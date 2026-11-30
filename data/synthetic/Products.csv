@@ -1,0 +1,806 @@
+ID,Type,Description,Notes,Supplier,FormulaPrice,Placeholder,Translation,Inventory,ManualPrice,ManufacturerPrice
+SKU-0001,sensor,Synthetic sensor part 0001,,Supplier 03,0.0,Cam Head,,,0.0,3.41
+SKU-0002,belt,Synthetic belt part 0002,,Supplier 11,0.0,Pinch Roller,,,0.0,7.61
+SKU-0003,belt,Synthetic belt part 0003,,Supplier 08,0.0,Wire Belt,,,19.39,3.46
+SKU-0004,pinch roller,Synthetic pinch roller part 0004,,Supplier 03,0.0,Cam Head,,,0.0,2.99
+SKU-0005,belt,Synthetic belt part 0005,,Supplier 04,0.0,Wire Belt,,,0.0,3.94
+SKU-0006,sensor,Synthetic sensor part 0006,,Supplier 12,0.0,Placeholder for Idler Tire,,,0.0,6.27
+SKU-0007,belt,Synthetic belt part 0007,,Supplier 09,0.0,Pinch Roller,,,0.0,1.91
+SKU-0008,belt,Synthetic belt part 0008,,Supplier 06,0.0,Wire Belt,,,22.78,2.21
+SKU-0009,idler tire,Synthetic idler tire part 0009,,Supplier 05,0.0,Sensor,,,0.0,3.71
+SKU-0010,idler tire,Synthetic idler tire part 0010,,Supplier 11,0.0,Wire Belt,,,0.0,5.39
+SKU-0011,belt,Synthetic belt part 0011,,Supplier 08,0.0,Wire Belt,,,0.0,7.07
+SKU-0012,belt,Synthetic belt part 0012,,Supplier 01,0.0,Fabric Belt,,,0.0,6.76
+SKU-0013,belt,Synthetic belt part 0013,,Supplier 03,0.0,Placeholder for Idler Tire,,,27.53,2.54
+SKU-0014,idler tire,Synthetic idler tire part 0014,,Supplier 03,0.0,Sensor,,,0.0,8.63
+SKU-0015,idler tire,Synthetic idler tire part 0015,,Supplier 08,0.0,Wire Belt,,,0.0,8.78
+SKU-0016,pinch roller,Synthetic pinch roller part 0016,,Supplier 04,0.0,Cam Head,,,0.0,7.54
+SKU-0017,belt,Synthetic belt part 0017,,Supplier 01,0.0,Sensor,,,0.0,5.19
+SKU-0018,belt,Synthetic belt part 0018,,Supplier 09,0.0,Idler Tire,,,0.0,2.11
+SKU-0019,belt,Synthetic belt part 0019,,Supplier 04,0.0,Pinch Roller,,,25.29,6.37
+SKU-0020,pinch roller,Synthetic pinch roller part 0020,,Supplier 08,0.0,Pinch Roller,,,23.48,1.59
+SKU-0021,belt,Synthetic belt part 0021,,Supplier 07,0.0,Wire Belt,,,0.0,7.92
+SKU-0022,belt,Synthetic belt part 0022,,Supplier 12,0.0,Fabric Belt,,,14.82,8.79
+SKU-0023,idler tire,Synthetic idler tire part 0023,,Supplier 09,0.0,Cam Head,,,7.98,3.37
+SKU-0024,belt,Synthetic belt part 0024,,Supplier 03,0.0,Pinch Roller,,,0.0,8.06
+SKU-0025,belt,Synthetic belt part 0025,,Supplier 01,0.0,Fabric Belt,,,17.18,5.79
+SKU-0026,pinch roller,Synthetic pinch roller part 0026,,Supplier 12,0.0,Sensor,,,16.2,8.01
+SKU-0027,idler tire,Synthetic idler tire part 0027,,Supplier 11,0.0,Idler Tire,,,0.0,4.0
+SKU-0028,belt,Synthetic belt part 0028,,Supplier 04,0.0,Wire Belt,,,0.0,3.19
+SKU-0029,pinch roller,Synthetic pinch roller part 0029,,Supplier 05,0.0,Wire Belt,,,0.0,7.0
+SKU-0030,idler tire,Synthetic idler tire part 0030,,Supplier 02,0.0,Cam Head,,,26.54,2.89
+SKU-0031,belt,Synthetic belt part 0031,,Supplier 04,0.0,Sensor,,,14.45,8.83
+SKU-0032,idler tire,Synthetic idler tire part 0032,,Supplier 03,0.0,Cam Head,,,0.0,4.04
+SKU-0033,belt,Synthetic belt part 0033,,Supplier 06,0.0,Pinch Roller,,,6.21,6.94
+SKU-0034,pinch roller,Synthetic pinch roller part 0034,,Supplier 07,0.0,Placeholder for Idler Tire,,,26.8,5.25
+SKU-0035,belt,Synthetic belt part 0035,,Supplier 07,0.0,Cam Head,,,0.0,7.28
+SKU-0036,pinch roller,Synthetic pinch roller part 0036,,Supplier 02,0.0,Wire Belt,,,19.25,2.66
+SKU-0037,idler tire,Synthetic idler tire part 0037,,Supplier 05,0.0,Sensor,,,0.0,7.13
+SKU-0038,belt,Synthetic belt part 0038,,Supplier 02,0.0,Fabric Belt,,,27.96,8.52
+SKU-0039,belt,Synthetic belt part 0039,,Supplier 09,0.0,Sensor,,,17.58,8.52
+SKU-0040,belt,Synthetic belt part 0040,,Supplier 09,0.0,Sensor,,,24.82,5.42
+SKU-0041,belt,Synthetic belt part 0041,,Supplier 12,0.0,Idler Tire,,,9.36,3.44
+SKU-0042,belt,Synthetic belt part 0042,,Supplier 09,0.0,Wire Belt,,,0.0,3.32
+SKU-0043,idler tire,Synthetic idler tire part 0043,,Supplier 06,0.0,Wire Belt,,,0.0,3.96
+SKU-0044,belt,Synthetic belt part 0044,,Supplier 03,0.0,Sensor,,,0.0,2.77
+SKU-0045,belt,Synthetic belt part 0045,,Supplier 04,0.0,Sensor,,,0.0,1.44
+SKU-0046,belt,Synthetic belt part 0046,,Supplier 12,0.0,Sensor,,,0.0,1.81
+SKU-0047,belt,Synthetic belt part 0047,,Supplier 03,0.0,Cam Head,,,0.0,7.78
+SKU-0048,belt,Synthetic belt part 0048,,Supplier 10,0.0,Fabric Belt,,,25.19,7.3
+SKU-0049,belt,Synthetic belt part 0049,,Supplier 12,0.0,Fabric Belt,,,19.51,7.99
+SKU-0050,belt,Synthetic belt part 0050,,Supplier 07,0.0,Wire Belt,,,0.0,6.44
+SKU-0051,belt,Synthetic belt part 0051,,Supplier 04,0.0,Idler Tire,,,0.0,5.5
+SKU-0052,belt,Synthetic belt part 0052,,Supplier 10,0.0,Idler Tire,,,0.0,3.65
+SKU-0053,belt,Synthetic belt part 0053,,Supplier 04,0.0,Idler Tire,,,27.26,8.09
+SKU-0054,belt,Synthetic belt part 0054,,Supplier 09,0.0,Placeholder for Idler Tire,,,0.0,1.88
+SKU-0055,belt,Synthetic belt part 0055,,Supplier 09,0.0,Pinch Roller,,,0.0,3.77
+SKU-0056,belt,Synthetic belt part 0056,,Supplier 09,0.0,Fabric Belt,,,0.0,7.43
+SKU-0057,belt,Synthetic belt part 0057,,Supplier 02,0.0,Cam Head,,,0.0,7.59
+SKU-0058,idler tire,Synthetic idler tire part 0058,,Supplier 07,0.0,Wire Belt,,,10.9,3.06
+SKU-0059,belt,Synthetic belt part 0059,,Supplier 11,0.0,Cam Head,,,11.82,4.3
+SKU-0060,belt,Synthetic belt part 0060,,Supplier 12,0.0,Fabric Belt,,,0.0,6.04
+SKU-0061,belt,Synthetic belt part 0061,,Supplier 08,0.0,Wire Belt,,,19.7,7.22
+SKU-0062,belt,Synthetic belt part 0062,,Supplier 08,0.0,Sensor,,,10.07,8.81
+SKU-0063,vu-meter bulbs,Synthetic vu-meter bulbs part 0063,,Supplier 03,0.0,Pinch Roller,,,10.2,3.38
+SKU-0064,belt,Synthetic belt part 0064,,Supplier 10,0.0,Fabric Belt,,,0.0,2.06
+SKU-0065,ribbon cable,Synthetic ribbon cable part 0065,,Supplier 04,0.0,Pinch Roller,,,27.66,7.03
+SKU-0066,belt,Synthetic belt part 0066,,Supplier 11,0.0,Idler Tire,,,12.55,3.45
+SKU-0067,belt,Synthetic belt part 0067,,Supplier 05,0.0,Fabric Belt,,,0.0,6.65
+SKU-0068,belt,Synthetic belt part 0068,,Supplier 09,0.0,Pinch Roller,,,0.0,5.02
+SKU-0069,sensor,Synthetic sensor part 0069,,Supplier 03,0.0,Cam Head,,,0.0,5.0
+SKU-0070,belt,Synthetic belt part 0070,,Supplier 04,0.0,Pinch Roller,,,16.48,3.71
+SKU-0071,belt,Synthetic belt part 0071,,Supplier 06,0.0,Cam Head,,,0.0,5.28
+SKU-0072,belt,Synthetic belt part 0072,,Supplier 09,0.0,Wire Belt,,,0.0,7.85
+SKU-0073,belt,Synthetic belt part 0073,,Supplier 03,0.0,Fabric Belt,,,0.0,1.52
+SKU-0074,belt,Synthetic belt part 0074,,Supplier 05,0.0,Placeholder for Idler Tire,,,0.0,4.04
+SKU-0075,pinch roller,Synthetic pinch roller part 0075,,Supplier 01,0.0,Fabric Belt,,,0.0,4.47
+SKU-0076,belt,Synthetic belt part 0076,,Supplier 07,0.0,Placeholder for Idler Tire,,,12.08,7.94
+SKU-0077,belt,Synthetic belt part 0077,,Supplier 05,0.0,Pinch Roller,,,19.0,8.23
+SKU-0078,belt,Synthetic belt part 0078,,Supplier 12,0.0,Sensor,,,14.99,5.25
+SKU-0079,belt,Synthetic belt part 0079,,Supplier 06,0.0,Idler Tire,,,18.56,1.39
+SKU-0080,idler tire,Synthetic idler tire part 0080,,Supplier 04,0.0,Sensor,,,0.0,7.01
+SKU-0081,belt,Synthetic belt part 0081,,Supplier 04,0.0,Pinch Roller,,,0.0,6.04
+SKU-0082,belt,Synthetic belt part 0082,,Supplier 08,0.0,Placeholder for Idler Tire,,,0.0,7.82
+SKU-0083,belt,Synthetic belt part 0083,,Supplier 09,0.0,Pinch Roller,,,0.0,5.25
+SKU-0084,belt,Synthetic belt part 0084,,Supplier 06,0.0,Sensor,,,7.46,6.55
+SKU-0085,belt,Synthetic belt part 0085,,Supplier 01,0.0,Wire Belt,,,0.0,7.93
+SKU-0086,belt,Synthetic belt part 0086,,Supplier 05,0.0,Pinch Roller,,,26.13,3.32
+SKU-0087,belt,Synthetic belt part 0087,,Supplier 10,0.0,Pinch Roller,,,0.0,8.9
+SKU-0088,belt,Synthetic belt part 0088,,Supplier 08,0.0,Idler Tire,,,0.0,4.3
+SKU-0089,idler tire,Synthetic idler tire part 0089,,Supplier 09,0.0,Placeholder for Idler Tire,,,0.0,8.46
+SKU-0090,idler tire,Synthetic idler tire part 0090,,Supplier 04,0.0,Sensor,,,0.0,5.45
+SKU-0091,belt,Synthetic belt part 0091,,Supplier 04,0.0,Pinch Roller,,,0.0,4.22
+SKU-0092,idler tire,Synthetic idler tire part 0092,,Supplier 11,0.0,Cam Head,,,0.0,3.69
+SKU-0093,pinch roller,Synthetic pinch roller part 0093,,Supplier 06,0.0,Placeholder for Idler Tire,,,0.0,1.89
+SKU-0094,idler tire,Synthetic idler tire part 0094,,Supplier 01,0.0,Pinch Roller,,,0.0,6.6
+SKU-0095,belt,Synthetic belt part 0095,,Supplier 12,0.0,Idler Tire,,,0.0,2.98
+SKU-0096,sensor,Synthetic sensor part 0096,,Supplier 09,0.0,Wire Belt,,,0.0,3.94
+SKU-0097,belt,Synthetic belt part 0097,,Supplier 09,0.0,Placeholder for Idler Tire,,,23.73,7.55
+SKU-0098,belt,Synthetic belt part 0098,,Supplier 09,0.0,Sensor,,,18.88,1.45
+SKU-0099,idler tire,Synthetic idler tire part 0099,,Supplier 01,0.0,Pinch Roller,,,0.0,6.83
+SKU-0100,belt,Synthetic belt part 0100,,Supplier 04,0.0,Idler Tire,,,13.2,7.31
+SKU-0101,idler tire,Synthetic idler tire part 0101,,Supplier 09,0.0,Cam Head,,,0.0,9.16
+SKU-0102,belt,Synthetic belt part 0102,,Supplier 08,0.0,Fabric Belt,,,14.25,5.66
+SKU-0103,belt,Synthetic belt part 0103,,Supplier 04,0.0,Pinch Roller,,,22.67,2.83
+SKU-0104,belt,Synthetic belt part 0104,,Supplier 07,0.0,Pinch Roller,,,0.0,2.66
+SKU-0105,belt,Synthetic belt part 0105,,Supplier 03,0.0,Wire Belt,,,0.0,8.71
+SKU-0106,belt,Synthetic belt part 0106,,Supplier 03,0.0,Fabric Belt,,,0.0,3.98
+SKU-0107,belt,Synthetic belt part 0107,,Supplier 10,0.0,Wire Belt,,,10.07,6.39
+SKU-0108,belt,Synthetic belt part 0108,,Supplier 03,0.0,Pinch Roller,,,0.0,4.56
+SKU-0109,belt,Synthetic belt part 0109,,Supplier 08,0.0,Fabric Belt,,,12.09,8.82
+SKU-0110,belt,Synthetic belt part 0110,,Supplier 01,0.0,Idler Tire,,,0.0,8.53
+SKU-0111,belt,Synthetic belt part 0111,,Supplier 03,0.0,Pinch Roller,,,11.43,5.55
+SKU-0112,belt,Synthetic belt part 0112,,Supplier 12,0.0,Placeholder for Idler Tire,,,0.0,4.72
+SKU-0113,idler tire,Synthetic idler tire part 0113,,Supplier 11,0.0,Pinch Roller,,,17.18,4.41
+SKU-0114,pinch roller,Synthetic pinch roller part 0114,,Supplier 08,0.0,Sensor,,,25.6,8.58
+SKU-0115,belt,Synthetic belt part 0115,,Supplier 08,0.0,Cam Head,,,20.52,7.86
+SKU-0116,belt,Synthetic belt part 0116,,Supplier 02,0.0,Pinch Roller,,,6.95,6.02
+SKU-0117,pinch roller,Synthetic pinch roller part 0117,,Supplier 07,0.0,Fabric Belt,,,27.15,6.69
+SKU-0118,idler tire,Synthetic idler tire part 0118,,Supplier 02,0.0,Placeholder for Idler Tire,,,0.0,8.19
+SKU-0119,belt,Synthetic belt part 0119,,Supplier 06,0.0,Wire Belt,,,0.0,8.28
+SKU-0120,belt,Synthetic belt part 0120,,Supplier 08,0.0,Wire Belt,,,0.0,7.01
+SKU-0121,belt,Synthetic belt part 0121,,Supplier 03,0.0,Idler Tire,,,26.76,1.31
+SKU-0122,belt,Synthetic belt part 0122,,Supplier 04,0.0,Placeholder for Idler Tire,,,0.0,4.11
+SKU-0123,idler tire,Synthetic idler tire part 0123,,Supplier 11,0.0,Sensor,,,0.0,7.51
+SKU-0124,belt,Synthetic belt part 0124,,Supplier 10,0.0,Fabric Belt,,,9.51,1.91
+SKU-0125,idler tire,Synthetic idler tire part 0125,,Supplier 07,0.0,Wire Belt,,,0.0,6.6
+SKU-0126,belt,Synthetic belt part 0126,,Supplier 08,0.0,Wire Belt,,,14.39,7.14
+SKU-0127,belt,Synthetic belt part 0127,,Supplier 03,0.0,Sensor,,,0.0,2.97
+SKU-0128,belt,Synthetic belt part 0128,,Supplier 05,0.0,Pinch Roller,,,19.83,7.39
+SKU-0129,belt,Synthetic belt part 0129,,Supplier 03,0.0,Placeholder for Idler Tire,,,0.0,5.44
+SKU-0130,pinch roller,Synthetic pinch roller part 0130,,Supplier 09,0.0,Pinch Roller,,,23.35,3.54
+SKU-0131,idler tire,Synthetic idler tire part 0131,,Supplier 08,0.0,Sensor,,,19.66,7.24
+SKU-0132,idler tire,Synthetic idler tire part 0132,,Supplier 11,0.0,Wire Belt,,,13.8,2.88
+SKU-0133,belt,Synthetic belt part 0133,,Supplier 04,0.0,Idler Tire,,,0.0,2.29
+SKU-0134,belt,Synthetic belt part 0134,,Supplier 06,0.0,Sensor,,,17.22,3.9
+SKU-0135,belt,Synthetic belt part 0135,,Supplier 06,0.0,Cam Head,,,0.0,3.8
+SKU-0136,belt,Synthetic belt part 0136,,Supplier 07,0.0,Idler Tire,,,23.91,8.44
+SKU-0137,belt,Synthetic belt part 0137,,Supplier 10,0.0,Placeholder for Idler Tire,,,25.11,5.04
+SKU-0138,idler tire,Synthetic idler tire part 0138,,Supplier 09,0.0,Pinch Roller,,,28.7,5.95
+SKU-0139,belt,Synthetic belt part 0139,,Supplier 05,0.0,Fabric Belt,,,0.0,1.76
+SKU-0140,idler tire,Synthetic idler tire part 0140,,Supplier 10,0.0,Pinch Roller,,,8.96,2.5
+SKU-0141,belt,Synthetic belt part 0141,,Supplier 02,0.0,Placeholder for Idler Tire,,,0.0,7.95
+SKU-0142,belt,Synthetic belt part 0142,,Supplier 10,0.0,Wire Belt,,,0.0,7.02
+SKU-0143,belt,Synthetic belt part 0143,,Supplier 04,0.0,Fabric Belt,,,13.1,3.15
+SKU-0144,belt,Synthetic belt part 0144,,Supplier 10,0.0,Sensor,,,7.4,8.35
+SKU-0145,belt,Synthetic belt part 0145,,Supplier 12,0.0,Fabric Belt,,,10.25,2.51
+SKU-0146,belt,Synthetic belt part 0146,,Supplier 01,0.0,Wire Belt,,,28.31,4.95
+SKU-0147,belt,Synthetic belt part 0147,,Supplier 11,0.0,Cam Head,,,0.0,2.46
+SKU-0148,belt,Synthetic belt part 0148,,Supplier 11,0.0,Cam Head,,,11.65,6.7
+SKU-0149,cam head,Synthetic cam head part 0149,,Supplier 05,0.0,Sensor,,,0.0,3.46
+SKU-0150,belt,Synthetic belt part 0150,,Supplier 05,0.0,Cam Head,,,8.43,2.88
+SKU-0151,belt,Synthetic belt part 0151,,Supplier 09,0.0,Pinch Roller,,,20.12,1.89
+SKU-0152,belt,Synthetic belt part 0152,,Supplier 08,0.0,Sensor,,,0.0,4.28
+SKU-0153,belt,Synthetic belt part 0153,,Supplier 01,0.0,Idler Tire,,,0.0,5.28
+SKU-0154,idler tire,Synthetic idler tire part 0154,,Supplier 04,0.0,Cam Head,,,0.0,3.03
+SKU-0155,idler tire,Synthetic idler tire part 0155,,Supplier 12,0.0,Pinch Roller,,,8.86,7.79
+SKU-0156,belt,Synthetic belt part 0156,,Supplier 08,0.0,Placeholder for Idler Tire,,,20.31,1.78
+SKU-0157,idler tire,Synthetic idler tire part 0157,,Supplier 06,0.0,Wire Belt,,,0.0,6.21
+SKU-0158,belt,Synthetic belt part 0158,,Supplier 04,0.0,Wire Belt,,,0.0,8.56
+SKU-0159,belt,Synthetic belt part 0159,,Supplier 08,0.0,Pinch Roller,,,0.0,1.96
+SKU-0160,belt,Synthetic belt part 0160,,Supplier 02,0.0,Wire Belt,,,0.0,2.06
+SKU-0161,belt,Synthetic belt part 0161,,Supplier 10,0.0,Wire Belt,,,0.0,6.33
+SKU-0162,belt,Synthetic belt part 0162,,Supplier 05,0.0,Idler Tire,,,16.73,5.05
+SKU-0163,belt,Synthetic belt part 0163,,Supplier 09,0.0,Fabric Belt,,,17.37,2.01
+SKU-0164,belt,Synthetic belt part 0164,,Supplier 06,0.0,Sensor,,,0.0,2.78
+SKU-0165,belt,Synthetic belt part 0165,,Supplier 11,0.0,Fabric Belt,,,0.0,9.24
+SKU-0166,belt,Synthetic belt part 0166,,Supplier 11,0.0,Pinch Roller,,,26.29,2.06
+SKU-0167,sensor,Synthetic sensor part 0167,,Supplier 04,0.0,Wire Belt,,,10.32,5.09
+SKU-0168,belt,Synthetic belt part 0168,,Supplier 05,0.0,Wire Belt,,,0.0,6.5
+SKU-0169,belt,Synthetic belt part 0169,,Supplier 02,0.0,Idler Tire,,,0.0,2.82
+SKU-0170,belt,Synthetic belt part 0170,,Supplier 12,0.0,Wire Belt,,,0.0,4.9
+SKU-0171,belt,Synthetic belt part 0171,,Supplier 03,0.0,Fabric Belt,,,0.0,2.47
+SKU-0172,belt,Synthetic belt part 0172,,Supplier 11,0.0,Fabric Belt,,,0.0,5.92
+SKU-0173,idler tire,Synthetic idler tire part 0173,,Supplier 07,0.0,Placeholder for Idler Tire,,,7.44,1.79
+SKU-0174,belt,Synthetic belt part 0174,,Supplier 06,0.0,Idler Tire,,,20.25,9.24
+SKU-0175,idler tire,Synthetic idler tire part 0175,,Supplier 06,0.0,Idler Tire,,,14.41,2.53
+SKU-0176,idler tire,Synthetic idler tire part 0176,,Supplier 09,0.0,Sensor,,,0.0,4.23
+SKU-0177,belt,Synthetic belt part 0177,,Supplier 05,0.0,Sensor,,,15.26,9.43
+SKU-0178,belt,Synthetic belt part 0178,,Supplier 05,0.0,Sensor,,,0.0,2.34
+SKU-0179,bluetooth module,Synthetic bluetooth module part 0179,,Supplier 07,0.0,Wire Belt,,,28.75,7.62
+SKU-0180,belt,Synthetic belt part 0180,,Supplier 06,0.0,Placeholder for Idler Tire,,,0.0,4.56
+SKU-0181,belt,Synthetic belt part 0181,,Supplier 06,0.0,Wire Belt,,,0.0,1.44
+SKU-0182,belt,Synthetic belt part 0182,,Supplier 10,0.0,Placeholder for Idler Tire,,,0.0,5.96
+SKU-0183,idler tire,Synthetic idler tire part 0183,,Supplier 06,0.0,,,,0.0,6.6
+SKU-0184,pinch roller,Synthetic pinch roller part 0184,,Supplier 10,0.0,,,,0.0,4.57
+SKU-0185,belt,Synthetic belt part 0185,,Supplier 02,0.0,,,,0.0,4.05
+SKU-0186,belt,Synthetic belt part 0186,,Supplier 03,0.0,,,,0.0,2.14
+SKU-0187,idler tire,Synthetic idler tire part 0187,,Supplier 12,0.0,,,,0.0,5.85
+SKU-0188,idler tire,Synthetic idler tire part 0188,,Supplier 01,0.0,,,,0.0,3.74
+SKU-0189,belt,Synthetic belt part 0189,,Supplier 01,0.0,,,,6.31,3.13
+SKU-0190,idler tire,Synthetic idler tire part 0190,,Supplier 02,0.0,,,,0.0,8.62
+SKU-0191,belt,Synthetic belt part 0191,,Supplier 01,0.0,,,,26.68,3.77
+SKU-0192,belt,Synthetic belt part 0192,,Supplier 01,0.0,,,,21.31,4.44
+SKU-0193,idler tire,Synthetic idler tire part 0193,,Supplier 09,0.0,,,,0.0,3.59
+SKU-0194,belt,Synthetic belt part 0194,,Supplier 01,0.0,,,,0.0,2.84
+SKU-0195,belt,Synthetic belt part 0195,,Supplier 06,0.0,,,,0.0,5.84
+SKU-0196,belt,Synthetic belt part 0196,,Supplier 10,0.0,,,,0.0,3.13
+SKU-0197,belt,Synthetic belt part 0197,,Supplier 11,0.0,,,,0.0,5.39
+SKU-0198,belt,Synthetic belt part 0198,,Supplier 04,0.0,,,,18.43,8.9
+SKU-0199,idler tire,Synthetic idler tire part 0199,,Supplier 08,0.0,,,,20.18,5.32
+SKU-0200,idler tire,Synthetic idler tire part 0200,,Supplier 09,0.0,,,,0.0,8.53
+SKU-0201,sensor,Synthetic sensor part 0201,,Supplier 11,0.0,,,,0.0,8.33
+SKU-0202,belt,Synthetic belt part 0202,,Supplier 01,0.0,,,,0.0,4.84
+SKU-0203,belt,Synthetic belt part 0203,,Supplier 06,0.0,,,,7.07,3.94
+SKU-0204,belt,Synthetic belt part 0204,,Supplier 11,0.0,,,,0.0,3.97
+SKU-0205,belt,Synthetic belt part 0205,,Supplier 06,0.0,,,,0.0,3.15
+SKU-0206,pinch roller,Synthetic pinch roller part 0206,,Supplier 10,0.0,,,,0.0,9.5
+SKU-0207,belt,Synthetic belt part 0207,,Supplier 12,0.0,,,,0.0,8.25
+SKU-0208,belt,Synthetic belt part 0208,,Supplier 03,0.0,,,,0.0,7.58
+SKU-0209,idler tire,Synthetic idler tire part 0209,,Supplier 09,0.0,,,,0.0,7.13
+SKU-0210,pinch roller,Synthetic pinch roller part 0210,,Supplier 04,0.0,,,,0.0,5.49
+SKU-0211,belt,Synthetic belt part 0211,,Supplier 11,0.0,,,,5.1,1.27
+SKU-0212,pinch roller,Synthetic pinch roller part 0212,,Supplier 12,0.0,,,,0.0,1.99
+SKU-0213,belt,Synthetic belt part 0213,,Supplier 07,0.0,,,,0.0,1.84
+SKU-0214,belt,Synthetic belt part 0214,,Supplier 02,0.0,,,,0.0,6.38
+SKU-0215,belt,Synthetic belt part 0215,,Supplier 06,0.0,,,,19.81,3.23
+SKU-0216,idler tire,Synthetic idler tire part 0216,,Supplier 02,0.0,,,,0.0,2.43
+SKU-0217,pinch roller,Synthetic pinch roller part 0217,,Supplier 11,0.0,,,,0.0,6.53
+SKU-0218,belt,Synthetic belt part 0218,,Supplier 10,0.0,,,,0.0,2.6
+SKU-0219,belt,Synthetic belt part 0219,,Supplier 05,0.0,,,,0.0,7.44
+SKU-0220,idler tire,Synthetic idler tire part 0220,,Supplier 06,0.0,,,,0.0,7.97
+SKU-0221,belt,Synthetic belt part 0221,,Supplier 04,0.0,,,,0.0,2.05
+SKU-0222,belt,Synthetic belt part 0222,,Supplier 05,0.0,,,,0.0,8.97
+SKU-0223,belt,Synthetic belt part 0223,,Supplier 12,0.0,,,,15.17,4.06
+SKU-0224,belt,Synthetic belt part 0224,,Supplier 04,0.0,,,,0.0,6.28
+SKU-0225,belt,Synthetic belt part 0225,,Supplier 09,0.0,,,,13.9,2.73
+SKU-0226,belt,Synthetic belt part 0226,,Supplier 03,0.0,,,,0.0,7.74
+SKU-0227,belt,Synthetic belt part 0227,,Supplier 08,0.0,,,,0.0,3.23
+SKU-0228,belt,Synthetic belt part 0228,,Supplier 01,0.0,,,,27.33,4.11
+SKU-0229,belt,Synthetic belt part 0229,,Supplier 06,0.0,,,,9.22,2.84
+SKU-0230,belt,Synthetic belt part 0230,,Supplier 04,0.0,,,,18.66,1.52
+SKU-0231,belt,Synthetic belt part 0231,,Supplier 09,0.0,,,,0.0,6.69
+SKU-0232,belt,Synthetic belt part 0232,,Supplier 04,0.0,,,,0.0,3.76
+SKU-0233,belt,Synthetic belt part 0233,,Supplier 04,0.0,,,,0.0,6.05
+SKU-0234,idler tire,Synthetic idler tire part 0234,,Supplier 08,0.0,,,,0.0,6.8
+SKU-0235,belt,Synthetic belt part 0235,,Supplier 09,0.0,,,,0.0,7.21
+SKU-0236,pinch roller,Synthetic pinch roller part 0236,,Supplier 11,0.0,,,,6.85,4.77
+SKU-0237,belt,Synthetic belt part 0237,,Supplier 05,0.0,,,,0.0,3.95
+SKU-0238,belt,Synthetic belt part 0238,,Supplier 05,0.0,,,,0.0,6.03
+SKU-0239,sensor,Synthetic sensor part 0239,,Supplier 01,0.0,,,,11.22,7.2
+SKU-0240,belt,Synthetic belt part 0240,,Supplier 09,0.0,,,,11.39,5.54
+SKU-0241,belt,Synthetic belt part 0241,,Supplier 04,0.0,,,,0.0,5.05
+SKU-0242,belt,Synthetic belt part 0242,,Supplier 01,0.0,,,,0.0,6.65
+SKU-0243,belt,Synthetic belt part 0243,,Supplier 12,0.0,,,,0.0,2.56
+SKU-0244,belt,Synthetic belt part 0244,,Supplier 11,0.0,,,,0.0,4.66
+SKU-0245,pinch roller,Synthetic pinch roller part 0245,,Supplier 07,0.0,,,,14.09,3.09
+SKU-0246,belt,Synthetic belt part 0246,,Supplier 10,0.0,,,,0.0,4.07
+SKU-0247,belt,Synthetic belt part 0247,,Supplier 08,0.0,,,,7.09,8.85
+SKU-0248,pinch roller,Synthetic pinch roller part 0248,,Supplier 07,0.0,,,,0.0,9.37
+SKU-0249,belt,Synthetic belt part 0249,,Supplier 07,0.0,,,,20.68,2.59
+SKU-0250,belt,Synthetic belt part 0250,,Supplier 01,0.0,,,,0.0,8.73
+SKU-0251,belt,Synthetic belt part 0251,,Supplier 12,0.0,,,,25.03,8.05
+SKU-0252,belt,Synthetic belt part 0252,,Supplier 04,0.0,,,,0.0,3.73
+SKU-0253,belt,Synthetic belt part 0253,,Supplier 05,0.0,,,,0.0,9.32
+SKU-0254,belt,Synthetic belt part 0254,,Supplier 05,0.0,,,,0.0,3.26
+SKU-0255,belt,Synthetic belt part 0255,,Supplier 06,0.0,,,,0.0,4.3
+SKU-0256,belt,Synthetic belt part 0256,,Supplier 10,0.0,,,,0.0,8.8
+SKU-0257,belt,Synthetic belt part 0257,,Supplier 03,0.0,,,,15.21,3.22
+SKU-0258,belt,Synthetic belt part 0258,,Supplier 02,0.0,,,,0.0,8.71
+SKU-0259,belt,Synthetic belt part 0259,,Supplier 08,0.0,,,,0.0,4.89
+SKU-0260,idler tire,Synthetic idler tire part 0260,,Supplier 07,0.0,,,,14.32,1.95
+SKU-0261,belt,Synthetic belt part 0261,,Supplier 09,0.0,,,,0.0,4.73
+SKU-0262,pinch roller,Synthetic pinch roller part 0262,,Supplier 09,0.0,,,,21.88,5.74
+SKU-0263,belt,Synthetic belt part 0263,,Supplier 12,0.0,,,,0.0,7.79
+SKU-0264,belt,Synthetic belt part 0264,,Supplier 06,0.0,,,,9.83,5.41
+SKU-0265,idler tire,Synthetic idler tire part 0265,,Supplier 12,0.0,,,,5.28,5.67
+SKU-0266,cam head,Synthetic cam head part 0266,,Supplier 06,0.0,,,,20.29,8.18
+SKU-0267,belt,Synthetic belt part 0267,,Supplier 11,0.0,,,,0.0,5.58
+SKU-0268,idler tire,Synthetic idler tire part 0268,,Supplier 04,0.0,,,,11.25,7.51
+SKU-0269,belt,Synthetic belt part 0269,,Supplier 12,0.0,,,,12.98,6.78
+SKU-0270,belt,Synthetic belt part 0270,,Supplier 07,0.0,,,,28.35,8.25
+SKU-0271,belt,Synthetic belt part 0271,,Supplier 09,0.0,,,,0.0,1.85
+SKU-0272,belt,Synthetic belt part 0272,,Supplier 11,0.0,,,,17.52,9.32
+SKU-0273,belt,Synthetic belt part 0273,,Supplier 06,0.0,,,,21.67,2.02
+SKU-0274,belt,Synthetic belt part 0274,,Supplier 09,0.0,,,,5.82,4.16
+SKU-0275,belt,Synthetic belt part 0275,,Supplier 09,0.0,,,,0.0,6.13
+SKU-0276,belt,Synthetic belt part 0276,,Supplier 02,0.0,,,,15.97,2.78
+SKU-0277,idler tire,Synthetic idler tire part 0277,,Supplier 12,0.0,,,,10.34,4.83
+SKU-0278,belt,Synthetic belt part 0278,,Supplier 04,0.0,,,,0.0,1.76
+SKU-0279,belt,Synthetic belt part 0279,,Supplier 07,0.0,,,,0.0,5.73
+SKU-0280,belt,Synthetic belt part 0280,,Supplier 06,0.0,,,,0.0,4.22
+SKU-0281,pinch roller,Synthetic pinch roller part 0281,,Supplier 10,0.0,,,,0.0,3.46
+SKU-0282,belt,Synthetic belt part 0282,,Supplier 02,0.0,,,,0.0,4.71
+SKU-0283,belt,Synthetic belt part 0283,,Supplier 10,0.0,,,,5.79,3.4
+SKU-0284,belt,Synthetic belt part 0284,,Supplier 11,0.0,,,,0.0,8.14
+SKU-0285,belt,Synthetic belt part 0285,,Supplier 07,0.0,,,,23.53,2.58
+SKU-0286,belt,Synthetic belt part 0286,,Supplier 12,0.0,,,,0.0,9.11
+SKU-0287,sensor,Synthetic sensor part 0287,,Supplier 08,0.0,,,,0.0,5.46
+SKU-0288,belt,Synthetic belt part 0288,,Supplier 10,0.0,,,,0.0,6.66
+SKU-0289,belt,Synthetic belt part 0289,,Supplier 08,0.0,,,,0.0,1.46
+SKU-0290,belt,Synthetic belt part 0290,,Supplier 07,0.0,,,,0.0,4.73
+SKU-0291,belt,Synthetic belt part 0291,,Supplier 04,0.0,,,,20.43,6.23
+SKU-0292,belt,Synthetic belt part 0292,,Supplier 05,0.0,,,,9.07,7.19
+SKU-0293,belt,Synthetic belt part 0293,,Supplier 04,0.0,,,,24.14,3.13
+SKU-0294,belt,Synthetic belt part 0294,,Supplier 08,0.0,,,,0.0,4.31
+SKU-0295,idler tire,Synthetic idler tire part 0295,,Supplier 09,0.0,,,,0.0,7.94
+SKU-0296,belt,Synthetic belt part 0296,,Supplier 11,0.0,,,,0.0,9.08
+SKU-0297,belt,Synthetic belt part 0297,,Supplier 05,0.0,,,,0.0,2.51
+SKU-0298,belt,Synthetic belt part 0298,,Supplier 10,0.0,,,,0.0,6.73
+SKU-0299,belt,Synthetic belt part 0299,,Supplier 10,0.0,,,,0.0,2.73
+SKU-0300,idler tire,Synthetic idler tire part 0300,,Supplier 07,0.0,,,,11.75,8.74
+SKU-0301,belt,Synthetic belt part 0301,,Supplier 06,0.0,,,,0.0,4.25
+SKU-0302,bluetooth module,Synthetic bluetooth module part 0302,,Supplier 02,0.0,,,,0.0,1.36
+SKU-0303,belt,Synthetic belt part 0303,,Supplier 07,0.0,,,,17.85,9.25
+SKU-0304,belt,Synthetic belt part 0304,,Supplier 04,0.0,,,,0.0,7.14
+SKU-0305,idler tire,Synthetic idler tire part 0305,,Supplier 07,0.0,,,,0.0,6.86
+SKU-0306,pinch roller,Synthetic pinch roller part 0306,,Supplier 09,0.0,,,,15.66,7.87
+SKU-0307,belt,Synthetic belt part 0307,,Supplier 05,0.0,,,,0.0,6.66
+SKU-0308,belt,Synthetic belt part 0308,,Supplier 12,0.0,,,,0.0,7.31
+SKU-0309,belt,Synthetic belt part 0309,,Supplier 03,0.0,,,,8.96,3.45
+SKU-0310,belt,Synthetic belt part 0310,,Supplier 05,0.0,,,,27.62,4.19
+SKU-0311,belt,Synthetic belt part 0311,,Supplier 11,0.0,,,,0.0,5.08
+SKU-0312,idler tire,Synthetic idler tire part 0312,,Supplier 06,0.0,,,,0.0,7.03
+SKU-0313,belt,Synthetic belt part 0313,,Supplier 01,0.0,,,,0.0,6.33
+SKU-0314,belt,Synthetic belt part 0314,,Supplier 06,0.0,,,,0.0,7.93
+SKU-0315,belt,Synthetic belt part 0315,,Supplier 03,0.0,,,,0.0,1.54
+SKU-0316,idler tire,Synthetic idler tire part 0316,,Supplier 08,0.0,,,,0.0,4.24
+SKU-0317,belt,Synthetic belt part 0317,,Supplier 04,0.0,,,,0.0,4.81
+SKU-0318,belt,Synthetic belt part 0318,,Supplier 03,0.0,,,,17.45,8.67
+SKU-0319,idler tire,Synthetic idler tire part 0319,,Supplier 10,0.0,,,,0.0,3.28
+SKU-0320,belt,Synthetic belt part 0320,,Supplier 06,0.0,,,,0.0,5.37
+SKU-0321,belt,Synthetic belt part 0321,,Supplier 05,0.0,,,,9.97,8.62
+SKU-0322,cam head,Synthetic cam head part 0322,,Supplier 10,0.0,,,,0.0,6.47
+SKU-0323,idler tire,Synthetic idler tire part 0323,,Supplier 05,0.0,,,,0.0,8.52
+SKU-0324,pinch roller,Synthetic pinch roller part 0324,,Supplier 10,0.0,,,,5.92,1.93
+SKU-0325,idler tire,Synthetic idler tire part 0325,,Supplier 07,0.0,,,,0.0,4.38
+SKU-0326,belt,Synthetic belt part 0326,,Supplier 09,0.0,,,,0.0,2.55
+SKU-0327,belt,Synthetic belt part 0327,,Supplier 09,0.0,,,,0.0,7.83
+SKU-0328,belt,Synthetic belt part 0328,,Supplier 11,0.0,,,,10.7,6.76
+SKU-0329,belt,Synthetic belt part 0329,,Supplier 02,0.0,,,,23.0,7.21
+SKU-0330,belt,Synthetic belt part 0330,,Supplier 05,0.0,,,,11.43,9.23
+SKU-0331,belt,Synthetic belt part 0331,,Supplier 03,0.0,,,,13.3,6.51
+SKU-0332,belt,Synthetic belt part 0332,,Supplier 07,0.0,,,,0.0,8.84
+SKU-0333,belt,Synthetic belt part 0333,,Supplier 06,0.0,,,,0.0,3.98
+SKU-0334,belt,Synthetic belt part 0334,,Supplier 08,0.0,,,,0.0,2.39
+SKU-0335,belt,Synthetic belt part 0335,,Supplier 06,0.0,,,,9.97,6.05
+SKU-0336,belt,Synthetic belt part 0336,,Supplier 06,0.0,,,,12.2,9.13
+SKU-0337,idler tire,Synthetic idler tire part 0337,,Supplier 01,0.0,,,,0.0,4.2
+SKU-0338,belt,Synthetic belt part 0338,,Supplier 03,0.0,,,,0.0,5.92
+SKU-0339,belt,Synthetic belt part 0339,,Supplier 07,0.0,,,,16.07,6.55
+SKU-0340,belt,Synthetic belt part 0340,,Supplier 09,0.0,,,,0.0,7.23
+SKU-0341,idler tire,Synthetic idler tire part 0341,,Supplier 02,0.0,,,,0.0,5.84
+SKU-0342,belt,Synthetic belt part 0342,,Supplier 09,0.0,,,,27.58,3.43
+SKU-0343,idler tire,Synthetic idler tire part 0343,,Supplier 02,0.0,,,,11.96,5.81
+SKU-0344,belt,Synthetic belt part 0344,,Supplier 04,0.0,,,,0.0,7.02
+SKU-0345,belt,Synthetic belt part 0345,,Supplier 01,0.0,,,,0.0,1.75
+SKU-0346,belt,Synthetic belt part 0346,,Supplier 10,0.0,,,,24.76,8.11
+SKU-0347,pinch roller,Synthetic pinch roller part 0347,,Supplier 11,0.0,,,,0.0,1.58
+SKU-0348,belt,Synthetic belt part 0348,,Supplier 11,0.0,,,,0.0,4.96
+SKU-0349,belt,Synthetic belt part 0349,,Supplier 06,0.0,,,,26.64,8.91
+SKU-0350,belt,Synthetic belt part 0350,,Supplier 11,0.0,,,,0.0,6.55
+SKU-0351,idler tire,Synthetic idler tire part 0351,,Supplier 11,0.0,,,,6.19,3.04
+SKU-0352,idler tire,Synthetic idler tire part 0352,,Supplier 08,0.0,,,,26.05,5.12
+SKU-0353,belt,Synthetic belt part 0353,,Supplier 08,0.0,,,,0.0,5.88
+SKU-0354,belt,Synthetic belt part 0354,,Supplier 06,0.0,,,,0.0,6.2
+SKU-0355,sensor,Synthetic sensor part 0355,,Supplier 05,0.0,,,,0.0,3.5
+SKU-0356,belt,Synthetic belt part 0356,,Supplier 05,0.0,,,,0.0,1.38
+SKU-0357,belt,Synthetic belt part 0357,,Supplier 04,0.0,,,,0.0,8.92
+SKU-0358,belt,Synthetic belt part 0358,,Supplier 01,0.0,,,,9.33,1.99
+SKU-0359,belt,Synthetic belt part 0359,,Supplier 06,0.0,,,,0.0,8.15
+SKU-0360,belt,Synthetic belt part 0360,,Supplier 10,0.0,,,,0.0,6.27
+SKU-0361,belt,Synthetic belt part 0361,,Supplier 12,0.0,,,,0.0,3.82
+SKU-0362,belt,Synthetic belt part 0362,,Supplier 12,0.0,,,,0.0,9.21
+SKU-0363,belt,Synthetic belt part 0363,,Supplier 10,0.0,,,,22.74,1.66
+SKU-0364,belt,Synthetic belt part 0364,,Supplier 03,0.0,,,,0.0,4.76
+SKU-0365,belt,Synthetic belt part 0365,,Supplier 05,0.0,,,,0.0,3.14
+SKU-0366,belt,Synthetic belt part 0366,,Supplier 05,0.0,,,,0.0,6.38
+SKU-0367,belt,Synthetic belt part 0367,,Supplier 07,0.0,,,,0.0,6.74
+SKU-0368,sensor,Synthetic sensor part 0368,,Supplier 03,0.0,,,,0.0,5.49
+SKU-0369,belt,Synthetic belt part 0369,,Supplier 03,0.0,,,,21.97,8.28
+SKU-0370,idler tire,Synthetic idler tire part 0370,,Supplier 06,0.0,,,,0.0,3.77
+SKU-0371,belt,Synthetic belt part 0371,,Supplier 02,0.0,,,,15.67,3.74
+SKU-0372,belt,Synthetic belt part 0372,,Supplier 05,0.0,,,,0.0,2.45
+SKU-0373,belt,Synthetic belt part 0373,,Supplier 10,0.0,,,,24.5,7.21
+SKU-0374,belt,Synthetic belt part 0374,,Supplier 09,0.0,,,,0.0,3.52
+SKU-0375,belt,Synthetic belt part 0375,,Supplier 01,0.0,,,,0.0,1.57
+SKU-0376,pinch roller,Synthetic pinch roller part 0376,,Supplier 04,0.0,,,,6.34,8.26
+SKU-0377,belt,Synthetic belt part 0377,,Supplier 06,0.0,,,,0.0,3.76
+SKU-0378,idler tire,Synthetic idler tire part 0378,,Supplier 11,0.0,,,,0.0,7.38
+SKU-0379,belt,Synthetic belt part 0379,,Supplier 08,0.0,,,,0.0,5.02
+SKU-0380,sensor,Synthetic sensor part 0380,,Supplier 12,0.0,,,,20.95,7.21
+SKU-0381,belt,Synthetic belt part 0381,,Supplier 01,0.0,,,,0.0,1.85
+SKU-0382,belt,Synthetic belt part 0382,,Supplier 01,0.0,,,,0.0,4.11
+SKU-0383,belt,Synthetic belt part 0383,,Supplier 08,0.0,,,,8.77,7.46
+SKU-0384,belt,Synthetic belt part 0384,,Supplier 01,0.0,,,,19.34,6.45
+SKU-0385,belt,Synthetic belt part 0385,,Supplier 01,0.0,,,,0.0,6.16
+SKU-0386,idler tire,Synthetic idler tire part 0386,,Supplier 03,0.0,,,,0.0,7.01
+SKU-0387,belt,Synthetic belt part 0387,,Supplier 02,0.0,,,,0.0,8.24
+SKU-0388,belt,Synthetic belt part 0388,,Supplier 09,0.0,,,,0.0,6.96
+SKU-0389,belt,Synthetic belt part 0389,,Supplier 01,0.0,,,,0.0,3.44
+SKU-0390,belt,Synthetic belt part 0390,,Supplier 02,0.0,,,,23.5,1.79
+SKU-0391,belt,Synthetic belt part 0391,,Supplier 06,0.0,,,,13.59,2.26
+SKU-0392,belt,Synthetic belt part 0392,,Supplier 11,0.0,,,,8.35,2.17
+SKU-0393,belt,Synthetic belt part 0393,,Supplier 05,0.0,,,,17.99,8.37
+SKU-0394,belt,Synthetic belt part 0394,,Supplier 02,0.0,,,,0.0,4.94
+SKU-0395,pinch roller,Synthetic pinch roller part 0395,,Supplier 06,0.0,,,,10.39,8.97
+SKU-0396,belt,Synthetic belt part 0396,,Supplier 08,0.0,,,,0.0,8.71
+SKU-0397,belt,Synthetic belt part 0397,,Supplier 07,0.0,,,,5.71,7.3
+SKU-0398,pinch roller,Synthetic pinch roller part 0398,,Supplier 04,0.0,,,,0.0,1.56
+SKU-0399,belt,Synthetic belt part 0399,,Supplier 07,0.0,,,,8.59,5.38
+SKU-0400,belt,Synthetic belt part 0400,,Supplier 11,0.0,,,,0.0,1.81
+SKU-0401,belt,Synthetic belt part 0401,,Supplier 08,0.0,,,,26.65,8.48
+SKU-0402,belt,Synthetic belt part 0402,,Supplier 08,0.0,,,,0.0,5.74
+SKU-0403,belt,Synthetic belt part 0403,,Supplier 02,0.0,,,,0.0,2.76
+SKU-0404,belt,Synthetic belt part 0404,,Supplier 12,0.0,,,,10.88,3.28
+SKU-0405,belt,Synthetic belt part 0405,,Supplier 12,0.0,,,,19.53,1.49
+SKU-0406,belt,Synthetic belt part 0406,,Supplier 12,0.0,,,,0.0,5.68
+SKU-0407,pinch roller,Synthetic pinch roller part 0407,,Supplier 11,0.0,,,,0.0,3.58
+SKU-0408,idler tire,Synthetic idler tire part 0408,,Supplier 03,0.0,,,,0.0,7.84
+SKU-0409,belt,Synthetic belt part 0409,,Supplier 11,0.0,,,,0.0,4.6
+SKU-0410,belt,Synthetic belt part 0410,,Supplier 04,0.0,,,,0.0,8.55
+SKU-0411,pinch roller,Synthetic pinch roller part 0411,,Supplier 06,0.0,,,,0.0,2.7
+SKU-0412,belt,Synthetic belt part 0412,,Supplier 10,0.0,,,,0.0,7.67
+SKU-0413,belt,Synthetic belt part 0413,,Supplier 04,0.0,,,,0.0,7.68
+SKU-0414,belt,Synthetic belt part 0414,,Supplier 03,0.0,,,,0.0,2.84
+SKU-0415,belt,Synthetic belt part 0415,,Supplier 09,0.0,,,,0.0,8.55
+SKU-0416,belt,Synthetic belt part 0416,,Supplier 07,0.0,,,,10.14,4.01
+SKU-0417,belt,Synthetic belt part 0417,,Supplier 03,0.0,,,,9.26,7.15
+SKU-0418,idler tire,Synthetic idler tire part 0418,,Supplier 07,0.0,,,,0.0,9.03
+SKU-0419,pinch roller,Synthetic pinch roller part 0419,,Supplier 01,0.0,,,,0.0,8.26
+SKU-0420,idler tire,Synthetic idler tire part 0420,,Supplier 04,0.0,,,,0.0,3.48
+SKU-0421,cam head,Synthetic cam head part 0421,,Supplier 08,0.0,,,,0.0,6.22
+SKU-0422,idler tire,Synthetic idler tire part 0422,,Supplier 09,0.0,,,,0.0,4.65
+SKU-0423,belt,Synthetic belt part 0423,,Supplier 12,0.0,,,,20.57,3.06
+SKU-0424,belt,Synthetic belt part 0424,,Supplier 10,0.0,,,,0.0,3.75
+SKU-0425,belt,Synthetic belt part 0425,,Supplier 09,0.0,,,,9.42,5.53
+SKU-0426,belt,Synthetic belt part 0426,,Supplier 10,0.0,,,,0.0,3.01
+SKU-0427,belt,Synthetic belt part 0427,,Supplier 09,0.0,,,,0.0,5.66
+SKU-0428,belt,Synthetic belt part 0428,,Supplier 02,0.0,,,,19.93,1.71
+SKU-0429,belt,Synthetic belt part 0429,,Supplier 05,0.0,,,,5.11,6.21
+SKU-0430,idler tire,Synthetic idler tire part 0430,,Supplier 11,0.0,,,,0.0,6.58
+SKU-0431,belt,Synthetic belt part 0431,,Supplier 08,0.0,,,,27.31,3.82
+SKU-0432,belt,Synthetic belt part 0432,,Supplier 12,0.0,,,,0.0,8.4
+SKU-0433,belt,Synthetic belt part 0433,,Supplier 06,0.0,,,,0.0,4.29
+SKU-0434,belt,Synthetic belt part 0434,,Supplier 09,0.0,,,,22.87,7.88
+SKU-0435,belt,Synthetic belt part 0435,,Supplier 09,0.0,,,,0.0,3.48
+SKU-0436,belt,Synthetic belt part 0436,,Supplier 07,0.0,,,,0.0,4.2
+SKU-0437,belt,Synthetic belt part 0437,,Supplier 07,0.0,,,,12.07,4.54
+SKU-0438,sensor,Synthetic sensor part 0438,,Supplier 10,0.0,,,,15.77,8.75
+SKU-0439,pinch roller,Synthetic pinch roller part 0439,,Supplier 11,0.0,,,,22.22,6.8
+SKU-0440,belt,Synthetic belt part 0440,,Supplier 09,0.0,,,,0.0,5.99
+SKU-0441,belt,Synthetic belt part 0441,,Supplier 04,0.0,,,,7.79,7.43
+SKU-0442,idler tire,Synthetic idler tire part 0442,,Supplier 06,0.0,,,,0.0,3.15
+SKU-0443,belt,Synthetic belt part 0443,,Supplier 01,0.0,,,,0.0,1.52
+SKU-0444,idler tire,Synthetic idler tire part 0444,,Supplier 11,0.0,,,,0.0,6.74
+SKU-0445,belt,Synthetic belt part 0445,,Supplier 04,0.0,,,,16.79,7.5
+SKU-0446,idler tire,Synthetic idler tire part 0446,,Supplier 04,0.0,,,,13.19,1.98
+SKU-0447,belt,Synthetic belt part 0447,,Supplier 12,0.0,,,,0.0,8.65
+SKU-0448,belt,Synthetic belt part 0448,,Supplier 04,0.0,,,,0.0,6.67
+SKU-0449,belt,Synthetic belt part 0449,,Supplier 02,0.0,,,,14.19,1.71
+SKU-0450,belt,Synthetic belt part 0450,,Supplier 12,0.0,,,,0.0,9.07
+SKU-0451,pinch roller,Synthetic pinch roller part 0451,,Supplier 06,0.0,,,,0.0,5.86
+SKU-0452,belt,Synthetic belt part 0452,,Supplier 05,0.0,,,,22.89,5.18
+SKU-0453,belt,Synthetic belt part 0453,,Supplier 02,0.0,,,0,0.0,3.65
+SKU-0454,belt,Synthetic belt part 0454,,Supplier 11,0.0,,,0,0.0,6.41
+SKU-0455,belt,Synthetic belt part 0455,,Supplier 09,0.0,,,0,19.19,6.18
+SKU-0456,belt,Synthetic belt part 0456,,Supplier 03,0.0,,,0,27.55,7.93
+SKU-0457,belt,Synthetic belt part 0457,,Supplier 06,0.0,,,0,25.49,7.5
+SKU-0458,idler tire,Synthetic idler tire part 0458,,Supplier 12,0.0,,,0,0.0,2.97
+SKU-0459,belt,Synthetic belt part 0459,,Supplier 04,0.0,,,0,0.0,6.42
+SKU-0460,pinch roller,Synthetic pinch roller part 0460,,Supplier 07,0.0,,,0,0.0,3.18
+SKU-0461,belt,Synthetic belt part 0461,,Supplier 09,0.0,,,0,0.0,3.14
+SKU-0462,belt,Synthetic belt part 0462,,Supplier 03,0.0,,,0,0.0,1.5
+SKU-0463,belt,Synthetic belt part 0463,,Supplier 09,0.0,,,0,24.33,7.81
+SKU-0464,idler tire,Synthetic idler tire part 0464,,Supplier 03,0.0,,,0,10.49,8.7
+SKU-0465,belt,Synthetic belt part 0465,,Supplier 06,0.0,,,0,24.17,8.63
+SKU-0466,belt,Synthetic belt part 0466,,Supplier 08,0.0,,,0,0.0,3.21
+SKU-0467,belt,Synthetic belt part 0467,,Supplier 07,0.0,,,0,17.64,1.86
+SKU-0468,belt,Synthetic belt part 0468,,Supplier 09,0.0,,,0,0.0,7.6
+SKU-0469,belt,Synthetic belt part 0469,,Supplier 08,0.0,,,0,0.0,6.7
+SKU-0470,belt,Synthetic belt part 0470,,Supplier 08,0.0,,,0,5.89,2.22
+SKU-0471,idler tire,Synthetic idler tire part 0471,,Supplier 05,0.0,,,0,0.0,7.81
+SKU-0472,belt,Synthetic belt part 0472,,Supplier 06,0.0,,,0,23.8,2.52
+SKU-0473,belt,Synthetic belt part 0473,,Supplier 09,0.0,,,0,0.0,2.36
+SKU-0474,belt,Synthetic belt part 0474,,Supplier 10,0.0,,,0,0.0,2.67
+SKU-0475,belt,Synthetic belt part 0475,,Supplier 01,0.0,,,0,20.22,1.71
+SKU-0476,belt,Synthetic belt part 0476,,Supplier 02,0.0,,,0,0.0,8.28
+SKU-0477,belt,Synthetic belt part 0477,,Supplier 06,0.0,,,0,10.99,1.54
+SKU-0478,belt,Synthetic belt part 0478,,Supplier 09,0.0,,,0,0.0,5.86
+SKU-0479,belt,Synthetic belt part 0479,,Supplier 11,0.0,,,112,0.0,3.33
+SKU-0480,belt,Synthetic belt part 0480,,Supplier 04,0.0,,,24,19.27,6.44
+SKU-0481,belt,Synthetic belt part 0481,,Supplier 11,0.0,,,50,10.8,7.4
+SKU-0482,belt,Synthetic belt part 0482,,Supplier 07,0.0,,,23,0.0,6.94
+SKU-0483,idler tire,Synthetic idler tire part 0483,,Supplier 08,0.0,,,63,0.0,3.38
+SKU-0484,idler tire,Synthetic idler tire part 0484,,Supplier 03,0.0,,,28,12.2,3.35
+SKU-0485,idler tire,Synthetic idler tire part 0485,,Supplier 07,0.0,,,91,0.0,1.35
+SKU-0486,belt,Synthetic belt part 0486,,Supplier 02,0.0,,,77,0.0,6.54
+SKU-0487,belt,Synthetic belt part 0487,,Supplier 07,0.0,,,86,14.88,3.32
+SKU-0488,belt,Synthetic belt part 0488,,Supplier 12,0.0,,,76,0.0,6.14
+SKU-0489,idler tire,Synthetic idler tire part 0489,,Supplier 10,0.0,,,37,0.0,6.15
+SKU-0490,idler tire,Synthetic idler tire part 0490,,Supplier 10,0.0,,,27,0.0,3.94
+SKU-0491,belt,Synthetic belt part 0491,,Supplier 01,0.0,,,39,16.97,5.61
+SKU-0492,belt,Synthetic belt part 0492,,Supplier 06,0.0,,,76,0.0,7.67
+SKU-0493,belt,Synthetic belt part 0493,,Supplier 04,0.0,,,20,13.98,2.75
+SKU-0494,belt,Synthetic belt part 0494,,Supplier 06,0.0,,,71,0.0,4.95
+SKU-0495,belt,Synthetic belt part 0495,,Supplier 11,0.0,,,48,11.25,6.13
+SKU-0496,belt,Synthetic belt part 0496,,Supplier 04,0.0,,,95,0.0,7.14
+SKU-0497,belt,Synthetic belt part 0497,,Supplier 12,0.0,,,42,13.68,5.38
+SKU-0498,belt,Synthetic belt part 0498,,Supplier 07,0.0,,,84,8.26,6.23
+SKU-0499,e-clip / c-clip,Synthetic e-clip / c-clip part 0499,,Supplier 11,0.0,,,45,0.0,1.36
+SKU-0500,idler tire,Synthetic idler tire part 0500,,Supplier 11,0.0,,,23,0.0,3.41
+SKU-0501,belt,Synthetic belt part 0501,,Supplier 12,0.0,,,94,0.0,3.31
+SKU-0502,idler tire,Synthetic idler tire part 0502,,Supplier 09,0.0,,,38,0.0,6.42
+SKU-0503,belt,Synthetic belt part 0503,,Supplier 09,0.0,,,97,0.0,6.15
+SKU-0504,belt,Synthetic belt part 0504,,Supplier 06,0.0,,,1,0.0,3.8
+SKU-0505,idler tire,Synthetic idler tire part 0505,,Supplier 02,0.0,,,68,0.0,3.69
+SKU-0506,belt,Synthetic belt part 0506,,Supplier 01,0.0,,,79,0.0,8.61
+SKU-0507,belt,Synthetic belt part 0507,,Supplier 05,0.0,,,90,0.0,6.26
+SKU-0508,belt,Synthetic belt part 0508,,Supplier 04,0.0,,,23,9.81,4.29
+SKU-0509,belt,Synthetic belt part 0509,,Supplier 10,0.0,,,111,0.0,4.44
+SKU-0510,pinch roller,Synthetic pinch roller part 0510,,Supplier 11,0.0,,,18,13.92,1.66
+SKU-0511,e-clip / c-clip,Synthetic e-clip / c-clip part 0511,,Supplier 11,0.0,,,76,18.78,6.55
+SKU-0512,belt,Synthetic belt part 0512,,Supplier 04,0.0,,,56,0.0,7.9
+SKU-0513,belt,Synthetic belt part 0513,,Supplier 10,0.0,,,29,0.0,7.74
+SKU-0514,belt,Synthetic belt part 0514,,Supplier 10,0.0,,,120,27.99,8.59
+SKU-0515,belt,Synthetic belt part 0515,,Supplier 07,0.0,,,90,8.48,4.15
+SKU-0516,belt,Synthetic belt part 0516,,Supplier 08,0.0,,,48,0.0,4.16
+SKU-0517,belt,Synthetic belt part 0517,,Supplier 11,0.0,,,16,0.0,3.55
+SKU-0518,belt,Synthetic belt part 0518,,Supplier 09,0.0,,,35,0.0,8.92
+SKU-0519,idler tire,Synthetic idler tire part 0519,,Supplier 11,0.0,,,108,21.28,1.45
+SKU-0520,belt,Synthetic belt part 0520,,Supplier 10,0.0,,,117,15.73,8.43
+SKU-0521,belt,Synthetic belt part 0521,,Supplier 08,0.0,,,8,18.68,1.43
+SKU-0522,belt,Synthetic belt part 0522,,Supplier 05,0.0,,,35,0.0,5.36
+SKU-0523,belt,Synthetic belt part 0523,,Supplier 09,0.0,,,35,23.97,5.67
+SKU-0524,belt,Synthetic belt part 0524,,Supplier 02,0.0,,,66,0.0,2.59
+SKU-0525,belt,Synthetic belt part 0525,,Supplier 10,0.0,,,19,25.5,7.62
+SKU-0526,idler tire,Synthetic idler tire part 0526,,Supplier 04,0.0,,,16,0.0,7.53
+SKU-0527,belt,Synthetic belt part 0527,,Supplier 09,0.0,,,47,0.0,5.03
+SKU-0528,belt,Synthetic belt part 0528,,Supplier 10,0.0,,,73,11.75,4.78
+SKU-0529,belt,Synthetic belt part 0529,,Supplier 11,0.0,,,93,0.0,9.16
+SKU-0530,idler tire,Synthetic idler tire part 0530,,Supplier 06,0.0,,,61,0.0,8.82
+SKU-0531,belt,Synthetic belt part 0531,,Supplier 07,0.0,,,4,0.0,1.55
+SKU-0532,sensor,Synthetic sensor part 0532,,Supplier 03,0.0,,,63,0.0,9.21
+SKU-0533,belt,Synthetic belt part 0533,,Supplier 04,0.0,,,26,0.0,5.93
+SKU-0534,belt,Synthetic belt part 0534,,Supplier 08,0.0,,,32,0.0,8.61
+SKU-0535,pinch roller,Synthetic pinch roller part 0535,,Supplier 06,0.0,,,52,23.8,3.81
+SKU-0536,belt,Synthetic belt part 0536,,Supplier 10,0.0,,,107,0.0,6.15
+SKU-0537,idler tire,Synthetic idler tire part 0537,,Supplier 04,0.0,,,33,0.0,4.42
+SKU-0538,belt,Synthetic belt part 0538,,Supplier 04,0.0,,,99,0.0,2.42
+SKU-0539,belt,Synthetic belt part 0539,,Supplier 12,0.0,,,55,0.0,8.64
+SKU-0540,belt,Synthetic belt part 0540,,Supplier 06,0.0,,,72,23.96,9.44
+SKU-0541,belt,Synthetic belt part 0541,,Supplier 09,0.0,,,118,0.0,3.27
+SKU-0542,belt,Synthetic belt part 0542,,Supplier 11,0.0,,,116,28.05,1.54
+SKU-0543,belt,Synthetic belt part 0543,,Supplier 06,0.0,,,47,13.48,3.68
+SKU-0544,belt,Synthetic belt part 0544,,Supplier 10,0.0,,,1,0.0,8.93
+SKU-0545,belt,Synthetic belt part 0545,,Supplier 04,0.0,,,69,0.0,8.29
+SKU-0546,belt,Synthetic belt part 0546,,Supplier 07,0.0,,,43,0.0,7.03
+SKU-0547,belt,Synthetic belt part 0547,,Supplier 02,0.0,,,98,5.03,5.97
+SKU-0548,sensor,Synthetic sensor part 0548,,Supplier 01,0.0,,,101,0.0,8.27
+SKU-0549,belt,Synthetic belt part 0549,,Supplier 08,0.0,,,110,27.15,8.49
+SKU-0550,belt,Synthetic belt part 0550,,Supplier 11,0.0,,,50,5.98,6.04
+SKU-0551,idler tire,Synthetic idler tire part 0551,,Supplier 08,0.0,,,101,0.0,6.95
+SKU-0552,pinch roller,Synthetic pinch roller part 0552,,Supplier 10,0.0,,,19,18.25,1.3
+SKU-0553,belt,Synthetic belt part 0553,,Supplier 04,0.0,,,38,18.68,4.83
+SKU-0554,belt,Synthetic belt part 0554,,Supplier 11,0.0,,,26,0.0,5.98
+SKU-0555,pinch roller,Synthetic pinch roller part 0555,,Supplier 12,0.0,,,47,0.0,3.45
+SKU-0556,belt,Synthetic belt part 0556,,Supplier 07,0.0,,,50,0.0,3.84
+SKU-0557,idler tire,Synthetic idler tire part 0557,,Supplier 09,0.0,,,19,0.0,4.34
+SKU-0558,belt,Synthetic belt part 0558,,Supplier 03,0.0,,,7,22.97,6.6
+SKU-0559,belt,Synthetic belt part 0559,,Supplier 08,0.0,,,6,0.0,6.56
+SKU-0560,belt,Synthetic belt part 0560,,Supplier 09,0.0,,,39,0.0,1.73
+SKU-0561,pinch roller,Synthetic pinch roller part 0561,,Supplier 01,0.0,,,67,0.0,8.49
+SKU-0562,belt,Synthetic belt part 0562,,Supplier 04,0.0,,,103,0.0,6.67
+SKU-0563,idler tire,Synthetic idler tire part 0563,,Supplier 01,0.0,,,72,7.58,6.66
+SKU-0564,belt,Synthetic belt part 0564,,Supplier 06,0.0,,,26,0.0,7.26
+SKU-0565,belt,Synthetic belt part 0565,,Supplier 08,0.0,,,99,11.58,4.64
+SKU-0566,belt,Synthetic belt part 0566,,Supplier 11,0.0,,,90,25.43,3.68
+SKU-0567,belt,Synthetic belt part 0567,,Supplier 12,0.0,,,18,10.06,5.96
+SKU-0568,belt,Synthetic belt part 0568,,Supplier 10,0.0,,,74,0.0,7.29
+SKU-0569,idler tire,Synthetic idler tire part 0569,,Supplier 02,0.0,,,8,0.0,8.0
+SKU-0570,belt,Synthetic belt part 0570,,Supplier 09,0.0,,,87,0.0,6.78
+SKU-0571,belt,Synthetic belt part 0571,,Supplier 01,0.0,,,50,0.0,6.34
+SKU-0572,cam head,Synthetic cam head part 0572,,Supplier 03,0.0,,,92,0.0,4.07
+SKU-0573,belt,Synthetic belt part 0573,,Supplier 09,0.0,,,80,17.89,4.48
+SKU-0574,belt,Synthetic belt part 0574,,Supplier 11,0.0,,,58,23.48,6.37
+SKU-0575,idler tire,Synthetic idler tire part 0575,,Supplier 12,0.0,,,90,0.0,6.18
+SKU-0576,belt,Synthetic belt part 0576,,Supplier 04,0.0,,,90,0.0,8.8
+SKU-0577,pinch roller,Synthetic pinch roller part 0577,,Supplier 09,0.0,,,51,0.0,1.56
+SKU-0578,idler tire,Synthetic idler tire part 0578,,Supplier 09,0.0,,,70,0.0,7.42
+SKU-0579,pinch roller,Synthetic pinch roller part 0579,,Supplier 01,0.0,,,19,10.76,5.1
+SKU-0580,belt,Synthetic belt part 0580,,Supplier 01,0.0,,,18,0.0,1.89
+SKU-0581,belt,Synthetic belt part 0581,,Supplier 11,0.0,,,31,0.0,3.62
+SKU-0582,belt,Synthetic belt part 0582,,Supplier 10,0.0,,,65,19.25,2.61
+SKU-0583,belt,Synthetic belt part 0583,,Supplier 05,0.0,,,49,0.0,7.86
+SKU-0584,belt,Synthetic belt part 0584,,Supplier 03,0.0,,,21,18.7,5.87
+SKU-0585,belt,Synthetic belt part 0585,,Supplier 11,0.0,,,86,0.0,2.81
+SKU-0586,pinch roller,Synthetic pinch roller part 0586,,Supplier 12,0.0,,,21,0.0,3.9
+SKU-0587,belt,Synthetic belt part 0587,,Supplier 03,0.0,,,56,6.34,5.73
+SKU-0588,belt,Synthetic belt part 0588,,Supplier 04,0.0,,,100,0.0,6.67
+SKU-0589,idler tire,Synthetic idler tire part 0589,,Supplier 02,0.0,,,30,0.0,6.96
+SKU-0590,belt,Synthetic belt part 0590,,Supplier 09,0.0,,,99,0.0,6.57
+SKU-0591,belt,Synthetic belt part 0591,,Supplier 11,0.0,,,5,0.0,1.95
+SKU-0592,idler tire,Synthetic idler tire part 0592,,Supplier 04,0.0,,,38,0.0,7.85
+SKU-0593,belt,Synthetic belt part 0593,,Supplier 04,0.0,,,70,0.0,2.05
+SKU-0594,idler tire,Synthetic idler tire part 0594,,Supplier 10,0.0,,,120,12.82,8.12
+SKU-0595,belt,Synthetic belt part 0595,,Supplier 08,0.0,,,43,0.0,4.07
+SKU-0596,belt,Synthetic belt part 0596,,Supplier 06,0.0,,,96,0.0,3.87
+SKU-0597,belt,Synthetic belt part 0597,,Supplier 07,0.0,,,8,17.48,9.27
+SKU-0598,pinch roller,Synthetic pinch roller part 0598,,Supplier 04,0.0,,,35,15.46,2.72
+SKU-0599,belt,Synthetic belt part 0599,,Supplier 08,0.0,,,6,0.0,6.26
+SKU-0600,tension band,Synthetic tension band part 0600,,Supplier 11,0.0,,,16,21.47,6.01
+SKU-0601,belt,Synthetic belt part 0601,,Supplier 12,0.0,,,60,12.26,9.17
+SKU-0602,idler tire,Synthetic idler tire part 0602,,Supplier 02,0.0,,,53,0.0,7.23
+SKU-0603,belt,Synthetic belt part 0603,,Supplier 09,0.0,,,81,28.91,7.29
+SKU-0604,belt,Synthetic belt part 0604,,Supplier 08,0.0,,,22,0.0,7.07
+SKU-0605,belt,Synthetic belt part 0605,,Supplier 11,0.0,,,26,0.0,3.73
+SKU-0606,belt,Synthetic belt part 0606,,Supplier 12,0.0,,,113,0.0,2.77
+SKU-0607,idler tire,Synthetic idler tire part 0607,,Supplier 09,0.0,,,17,0.0,3.4
+SKU-0608,belt,Synthetic belt part 0608,,Supplier 04,0.0,,,20,0.0,1.29
+SKU-0609,belt,Synthetic belt part 0609,,Supplier 07,0.0,,,51,0.0,2.01
+SKU-0610,idler tire,Synthetic idler tire part 0610,,Supplier 04,0.0,,,42,8.23,3.48
+SKU-0611,belt,Synthetic belt part 0611,,Supplier 08,0.0,,,61,5.01,6.3
+SKU-0612,belt,Synthetic belt part 0612,,Supplier 04,0.0,,,17,27.45,4.78
+SKU-0613,belt,Synthetic belt part 0613,,Supplier 02,0.0,,,29,27.38,7.2
+SKU-0614,idler tire,Synthetic idler tire part 0614,,Supplier 07,0.0,,,4,0.0,8.42
+SKU-0615,idler tire,Synthetic idler tire part 0615,,Supplier 10,0.0,,,105,0.0,7.95
+SKU-0616,belt,Synthetic belt part 0616,,Supplier 05,0.0,,,113,0.0,8.13
+SKU-0617,pinch roller,Synthetic pinch roller part 0617,,Supplier 05,0.0,,,62,20.28,2.89
+SKU-0618,sensor,Synthetic sensor part 0618,,Supplier 03,0.0,,,98,27.9,8.44
+SKU-0619,belt,Synthetic belt part 0619,,Supplier 12,0.0,,,17,6.66,6.08
+SKU-0620,belt,Synthetic belt part 0620,,Supplier 08,0.0,,,19,0.0,5.56
+SKU-0621,belt,Synthetic belt part 0621,,Supplier 10,0.0,,,5,10.33,8.9
+SKU-0622,belt,Synthetic belt part 0622,,Supplier 02,0.0,,,77,18.27,2.02
+SKU-0623,belt,Synthetic belt part 0623,,Supplier 04,0.0,,,47,18.72,7.62
+SKU-0624,belt,Synthetic belt part 0624,,Supplier 04,0.0,,,7,0.0,9.2
+SKU-0625,belt,Synthetic belt part 0625,,Supplier 03,0.0,,,67,0.0,2.66
+SKU-0626,belt,Synthetic belt part 0626,,Supplier 11,0.0,,,90,0.0,9.35
+SKU-0627,belt,Synthetic belt part 0627,,Supplier 01,0.0,,,65,0.0,5.27
+SKU-0628,belt,Synthetic belt part 0628,,Supplier 12,0.0,,,99,0.0,6.0
+SKU-0629,belt,Synthetic belt part 0629,,Supplier 03,0.0,,,32,0.0,8.09
+SKU-0630,sensor,Synthetic sensor part 0630,,Supplier 05,0.0,,,2,0.0,2.51
+SKU-0631,belt,Synthetic belt part 0631,,Supplier 09,0.0,,,57,17.59,7.51
+SKU-0632,belt,Synthetic belt part 0632,,Supplier 10,0.0,,,80,18.92,2.33
+SKU-0633,belt,Synthetic belt part 0633,,Supplier 10,0.0,,,40,0.0,2.61
+SKU-0634,belt,Synthetic belt part 0634,,Supplier 11,0.0,,,13,14.18,1.94
+SKU-0635,pinch roller,Synthetic pinch roller part 0635,,Supplier 07,0.0,,,11,0.0,7.73
+SKU-0636,belt,Synthetic belt part 0636,,Supplier 01,0.0,,,91,0.0,9.27
+SKU-0637,idler tire,Synthetic idler tire part 0637,,Supplier 10,0.0,,,93,0.0,5.41
+SKU-0638,belt,Synthetic belt part 0638,,Supplier 09,0.0,,,25,25.21,8.97
+SKU-0639,belt,Synthetic belt part 0639,,Supplier 06,0.0,,,117,0.0,5.42
+SKU-0640,belt,Synthetic belt part 0640,,Supplier 04,0.0,,,43,8.5,3.87
+SKU-0641,belt,Synthetic belt part 0641,,Supplier 02,0.0,,,53,23.4,9.46
+SKU-0642,idler tire,Synthetic idler tire part 0642,,Supplier 04,0.0,,,62,0.0,5.05
+SKU-0643,belt,Synthetic belt part 0643,,Supplier 05,0.0,,,68,0.0,5.83
+SKU-0644,belt,Synthetic belt part 0644,,Supplier 03,0.0,,,74,0.0,5.33
+SKU-0645,belt,Synthetic belt part 0645,,Supplier 02,0.0,,,37,0.0,6.4
+SKU-0646,idler tire,Synthetic idler tire part 0646,,Supplier 04,0.0,,,49,0.0,6.8
+SKU-0647,belt,Synthetic belt part 0647,,Supplier 03,0.0,,,38,0.0,8.78
+SKU-0648,idler tire,Synthetic idler tire part 0648,,Supplier 04,0.0,,,35,0.0,4.03
+SKU-0649,belt,Synthetic belt part 0649,,Supplier 03,0.0,,,116,0.0,6.9
+SKU-0650,belt,Synthetic belt part 0650,,Supplier 10,0.0,,,75,12.61,1.33
+SKU-0651,idler tire,Synthetic idler tire part 0651,,Supplier 02,0.0,,,29,0.0,5.56
+SKU-0652,pinch roller,Synthetic pinch roller part 0652,,Supplier 03,0.0,,,104,14.5,9.15
+SKU-0653,belt,Synthetic belt part 0653,,Supplier 03,0.0,,,111,12.35,8.29
+SKU-0654,belt,Synthetic belt part 0654,,Supplier 03,0.0,,,113,0.0,1.37
+SKU-0655,belt,Synthetic belt part 0655,,Supplier 06,0.0,,,48,0.0,3.81
+SKU-0656,idler tire,Synthetic idler tire part 0656,,Supplier 01,0.0,,,14,0.0,8.51
+SKU-0657,belt,Synthetic belt part 0657,,Supplier 03,0.0,,,83,11.59,5.32
+SKU-0658,belt,Synthetic belt part 0658,,Supplier 01,0.0,,,98,5.56,7.0
+SKU-0659,belt,Synthetic belt part 0659,,Supplier 05,0.0,,,106,10.44,1.56
+SKU-0660,belt,Synthetic belt part 0660,,Supplier 07,0.0,,,41,18.53,1.69
+SKU-0661,belt,Synthetic belt part 0661,,Supplier 11,0.0,,,10,0.0,4.56
+SKU-0662,belt,Synthetic belt part 0662,,Supplier 05,0.0,,,48,0.0,3.48
+SKU-0663,belt,Synthetic belt part 0663,,Supplier 06,0.0,,,59,0.0,6.05
+SKU-0664,belt,Synthetic belt part 0664,,Supplier 03,0.0,,,19,0.0,6.47
+SKU-0665,belt,Synthetic belt part 0665,,Supplier 05,0.0,,,56,0.0,7.43
+SKU-0666,belt,Synthetic belt part 0666,,Supplier 04,0.0,,,65,27.71,8.82
+SKU-0667,belt,Synthetic belt part 0667,,Supplier 12,0.0,,,89,0.0,4.68
+SKU-0668,belt,Synthetic belt part 0668,,Supplier 07,0.0,,,84,26.29,3.28
+SKU-0669,belt,Synthetic belt part 0669,,Supplier 01,0.0,,,103,11.48,7.21
+SKU-0670,belt,Synthetic belt part 0670,,Supplier 06,0.0,,,115,0.0,8.49
+SKU-0671,belt,Synthetic belt part 0671,,Supplier 02,0.0,,,94,11.61,2.76
+SKU-0672,belt,Synthetic belt part 0672,,Supplier 05,0.0,,,48,19.09,2.88
+SKU-0673,belt,Synthetic belt part 0673,,Supplier 08,0.0,,,95,0.0,2.23
+SKU-0674,belt,Synthetic belt part 0674,,Supplier 03,0.0,,,30,0.0,7.41
+SKU-0675,belt,Synthetic belt part 0675,,Supplier 10,0.0,,,53,9.72,1.39
+SKU-0676,belt,Synthetic belt part 0676,,Supplier 05,0.0,,,99,0.0,9.19
+SKU-0677,belt,Synthetic belt part 0677,,Supplier 07,0.0,,,7,0.0,5.38
+SKU-0678,belt,Synthetic belt part 0678,,Supplier 04,0.0,,,22,28.55,1.27
+SKU-0679,idler tire,Synthetic idler tire part 0679,,Supplier 10,0.0,,,73,25.77,7.39
+SKU-0680,belt,Synthetic belt part 0680,,Supplier 10,0.0,,,26,0.0,7.88
+SKU-0681,sensor,Synthetic sensor part 0681,,Supplier 08,0.0,,,25,9.01,1.42
+SKU-0682,belt,Synthetic belt part 0682,,Supplier 10,0.0,,,54,0.0,5.94
+SKU-0683,belt,Synthetic belt part 0683,,Supplier 06,0.0,,,88,0.0,7.96
+SKU-0684,belt,Synthetic belt part 0684,,Supplier 05,0.0,,,101,0.0,4.07
+SKU-0685,belt,Synthetic belt part 0685,,Supplier 12,0.0,,,32,17.6,6.51
+SKU-0686,belt,Synthetic belt part 0686,,Supplier 01,0.0,,,20,0.0,8.78
+SKU-0687,belt,Synthetic belt part 0687,,Supplier 05,0.0,,,5,0.0,8.07
+SKU-0688,belt,Synthetic belt part 0688,,Supplier 05,0.0,,,13,0.0,5.34
+SKU-0689,idler tire,Synthetic idler tire part 0689,,Supplier 12,0.0,,,106,13.19,7.36
+SKU-0690,belt,Synthetic belt part 0690,,Supplier 03,0.0,,,59,0.0,5.32
+SKU-0691,belt,Synthetic belt part 0691,,Supplier 03,0.0,,,35,0.0,9.35
+SKU-0692,sensor,Synthetic sensor part 0692,,Supplier 03,0.0,,,112,16.06,8.48
+SKU-0693,belt,Synthetic belt part 0693,,Supplier 01,0.0,,,42,11.11,7.98
+SKU-0694,idler tire,Synthetic idler tire part 0694,,Supplier 08,0.0,,,77,0.0,9.22
+SKU-0695,belt,Synthetic belt part 0695,,Supplier 03,0.0,,,16,17.23,4.27
+SKU-0696,belt,Synthetic belt part 0696,,Supplier 12,0.0,,,120,0.0,7.46
+SKU-0697,belt,Synthetic belt part 0697,,Supplier 03,0.0,,,39,0.0,4.82
+SKU-0698,pinch roller,Synthetic pinch roller part 0698,,Supplier 06,0.0,,,83,0.0,1.36
+SKU-0699,belt,Synthetic belt part 0699,,Supplier 11,0.0,,,117,0.0,6.74
+SKU-0700,belt,Synthetic belt part 0700,,Supplier 06,0.0,,,69,0.0,6.02
+SKU-0701,belt,Synthetic belt part 0701,,Supplier 01,0.0,,,105,0.0,2.05
+SKU-0702,idler tire,Synthetic idler tire part 0702,,Supplier 08,0.0,,,19,14.17,2.84
+SKU-0703,belt,Synthetic belt part 0703,,Supplier 12,0.0,,,101,0.0,4.03
+SKU-0704,belt,Synthetic belt part 0704,,Supplier 07,0.0,,,47,0.0,1.39
+SKU-0705,idler tire,Synthetic idler tire part 0705,,Supplier 10,0.0,,,35,0.0,1.49
+SKU-0706,pinch roller,Synthetic pinch roller part 0706,,Supplier 09,0.0,,,19,0.0,4.56
+SKU-0707,belt,Synthetic belt part 0707,,Supplier 08,0.0,,,86,0.0,7.4
+SKU-0708,pinch roller,Synthetic pinch roller part 0708,,Supplier 02,0.0,,,42,23.75,6.3
+SKU-0709,belt,Synthetic belt part 0709,,Supplier 05,0.0,,,27,28.4,6.71
+SKU-0710,belt,Synthetic belt part 0710,,Supplier 10,0.0,,,95,0.0,4.54
+SKU-0711,pinch roller,Synthetic pinch roller part 0711,,Supplier 12,0.0,,,57,5.82,3.8
+SKU-0712,belt,Synthetic belt part 0712,,Supplier 07,0.0,,,105,12.8,5.57
+SKU-0713,belt,Synthetic belt part 0713,,Supplier 08,0.0,,,2,0.0,6.39
+SKU-0714,belt,Synthetic belt part 0714,,Supplier 08,0.0,,,114,26.49,8.15
+SKU-0715,belt,Synthetic belt part 0715,,Supplier 10,0.0,,,28,13.07,7.52
+SKU-0716,belt,Synthetic belt part 0716,,Supplier 04,0.0,,,103,9.44,1.68
+SKU-0717,belt,Synthetic belt part 0717,,Supplier 05,0.0,,,28,13.0,2.08
+SKU-0718,belt,Synthetic belt part 0718,,Supplier 07,0.0,,,101,10.53,8.66
+SKU-0719,belt,Synthetic belt part 0719,,Supplier 06,0.0,,,55,0.0,4.74
+SKU-0720,belt,Synthetic belt part 0720,,Supplier 03,0.0,,,5,0.0,6.4
+SKU-0721,belt,Synthetic belt part 0721,,Supplier 02,0.0,,,46,5.7,3.03
+SKU-0722,belt,Synthetic belt part 0722,,Supplier 09,0.0,,,41,28.9,5.91
+SKU-0723,idler tire,Synthetic idler tire part 0723,,Supplier 10,0.0,,,83,10.34,8.41
+SKU-0724,belt,Synthetic belt part 0724,,Supplier 09,0.0,,,80,8.33,8.01
+SKU-0725,belt,Synthetic belt part 0725,,Supplier 05,0.0,,,90,0.0,8.03
+SKU-0726,belt,Synthetic belt part 0726,,Supplier 03,0.0,,,5,0.0,7.04
+SKU-0727,belt,Synthetic belt part 0727,,Supplier 11,0.0,,,75,16.0,8.69
+SKU-0728,belt,Synthetic belt part 0728,,Supplier 12,0.0,,,97,0.0,6.91
+SKU-0729,idler tire,Synthetic idler tire part 0729,,Supplier 02,0.0,,,44,0.0,2.55
+SKU-0730,belt,Synthetic belt part 0730,,Supplier 10,0.0,,,29,19.87,7.31
+SKU-0731,belt,Synthetic belt part 0731,,Supplier 04,0.0,,,38,0.0,2.44
+SKU-0732,belt,Synthetic belt part 0732,,Supplier 06,0.0,,,116,28.75,8.49
+SKU-0733,belt,Synthetic belt part 0733,,Supplier 05,0.0,,,5,23.14,2.67
+SKU-0734,belt,Synthetic belt part 0734,,Supplier 02,0.0,,,47,0.0,2.45
+SKU-0735,belt,Synthetic belt part 0735,,Supplier 04,0.0,,,34,0.0,3.54
+SKU-0736,belt,Synthetic belt part 0736,,Supplier 03,0.0,,,54,0.0,4.88
+SKU-0737,belt,Synthetic belt part 0737,,Supplier 09,0.0,,,15,0.0,8.4
+SKU-0738,idler tire,Synthetic idler tire part 0738,,Supplier 09,0.0,,,16,23.03,5.22
+SKU-0739,belt,Synthetic belt part 0739,,Supplier 11,0.0,,,65,21.4,5.81
+SKU-0740,idler tire,Synthetic idler tire part 0740,,Supplier 05,0.0,,,42,24.76,7.3
+SKU-0741,belt,Synthetic belt part 0741,,Supplier 06,0.0,,,103,0.0,8.01
+SKU-0742,belt,Synthetic belt part 0742,,Supplier 11,0.0,,,53,0.0,1.35
+SKU-0743,belt,Synthetic belt part 0743,,Supplier 03,0.0,,,59,0.0,3.66
+SKU-0744,belt,Synthetic belt part 0744,,Supplier 11,0.0,,,73,0.0,5.81
+SKU-0745,belt,Synthetic belt part 0745,,Supplier 04,0.0,,,113,0.0,6.88
+SKU-0746,belt,Synthetic belt part 0746,,Supplier 02,0.0,,,32,0.0,6.61
+SKU-0747,cam head,Synthetic cam head part 0747,,Supplier 06,0.0,,,15,0.0,3.68
+SKU-0748,belt,Synthetic belt part 0748,,Supplier 12,0.0,,,17,0.0,1.8
+SKU-0749,c-gear,Synthetic c-gear part 0749,,Supplier 04,0.0,,,108,0.0,8.44
+SKU-0750,belt,Synthetic belt part 0750,,Supplier 04,0.0,,,116,0.0,2.91
+SKU-0751,belt,Synthetic belt part 0751,,Supplier 12,0.0,,,54,16.7,7.12
+SKU-0752,belt,Synthetic belt part 0752,,Supplier 05,0.0,,,9,0.0,5.39
+SKU-0753,belt,Synthetic belt part 0753,,Supplier 06,0.0,,,115,23.35,7.35
+SKU-0754,belt,Synthetic belt part 0754,,Supplier 08,0.0,,,109,7.9,4.33
+SKU-0755,belt,Synthetic belt part 0755,,Supplier 10,0.0,,,21,5.48,7.38
+SKU-0756,belt,Synthetic belt part 0756,,Supplier 11,0.0,,,6,0.0,6.8
+SKU-0757,belt,Synthetic belt part 0757,,Supplier 03,0.0,,,51,19.29,3.44
+SKU-0758,belt,Synthetic belt part 0758,,Supplier 08,0.0,,,78,9.21,2.49
+SKU-0759,idler tire,Synthetic idler tire part 0759,,Supplier 09,0.0,,,23,0.0,8.37
+SKU-0760,sensor,Synthetic sensor part 0760,,Supplier 10,0.0,,,102,8.38,7.82
+SKU-0761,belt,Synthetic belt part 0761,,Supplier 12,0.0,,,24,0.0,1.8
+SKU-0762,belt,Synthetic belt part 0762,,Supplier 12,0.0,,,99,0.0,6.75
+SKU-0763,belt,Synthetic belt part 0763,,Supplier 09,0.0,,,75,0.0,4.29
+SKU-0764,pinch roller,Synthetic pinch roller part 0764,,Supplier 06,0.0,,,8,15.04,5.74
+SKU-0765,belt,Synthetic belt part 0765,,Supplier 05,0.0,,,74,0.0,2.51
+SKU-0766,belt,Synthetic belt part 0766,,Supplier 01,0.0,,,46,9.52,8.56
+SKU-0767,belt,Synthetic belt part 0767,,Supplier 10,0.0,,,23,0.0,5.82
+SKU-0768,idler tire,Synthetic idler tire part 0768,,Supplier 06,0.0,,,69,0.0,6.49
+SKU-0769,belt,Synthetic belt part 0769,,Supplier 06,0.0,,,50,0.0,4.42
+SKU-0770,belt,Synthetic belt part 0770,,Supplier 09,0.0,,,61,26.53,4.75
+SKU-0771,sensor,Synthetic sensor part 0771,,Supplier 08,0.0,,,31,27.87,7.5
+SKU-0772,belt,Synthetic belt part 0772,,Supplier 05,0.0,,,43,8.63,5.66
+SKU-0773,belt,Synthetic belt part 0773,,Supplier 10,0.0,,,66,0.0,1.85
+SKU-0774,idler tire,Synthetic idler tire part 0774,,Supplier 09,0.0,,,9,0.0,3.64
+SKU-0775,belt,Synthetic belt part 0775,,Supplier 05,0.0,,,79,7.77,2.25
+SKU-0776,belt,Synthetic belt part 0776,,Supplier 03,0.0,,,54,20.06,8.39
+SKU-0777,pinch roller,Synthetic pinch roller part 0777,,Supplier 04,0.0,,,80,28.25,5.28
+SKU-0778,sensor,Synthetic sensor part 0778,,Supplier 06,0.0,,,1,0.0,9.0
+SKU-0779,belt,Synthetic belt part 0779,,Supplier 04,0.0,,,51,0.0,7.17
+SKU-0780,belt,Synthetic belt part 0780,,Supplier 09,0.0,,,68,7.91,6.55
+SKU-0781,belt,Synthetic belt part 0781,,Supplier 05,0.0,,,46,9.99,8.15
+SKU-0782,idler tire,Synthetic idler tire part 0782,,Supplier 08,0.0,,,1,0.0,4.19
+SKU-0783,belt,Synthetic belt part 0783,,Supplier 04,0.0,,,68,0.0,5.52
+SKU-0784,belt,Synthetic belt part 0784,,Supplier 06,0.0,,,47,28.37,6.93
+SKU-0785,belt,Synthetic belt part 0785,,Supplier 06,0.0,,,18,0.0,6.98
+SKU-0786,idler tire,Synthetic idler tire part 0786,,Supplier 03,0.0,,,98,21.41,1.93
+SKU-0787,belt,Synthetic belt part 0787,,Supplier 02,0.0,,,118,0.0,9.48
+SKU-0788,pinch roller,Synthetic pinch roller part 0788,,Supplier 09,0.0,,,37,0.0,6.39
+SKU-0789,belt,Synthetic belt part 0789,,Supplier 02,0.0,,,33,21.69,5.07
+SKU-0790,belt,Synthetic belt part 0790,,Supplier 03,0.0,,,93,0.0,6.83
+SKU-0791,belt,Synthetic belt part 0791,,Supplier 02,0.0,,,64,0.0,1.72
+SKU-0792,belt,Synthetic belt part 0792,,Supplier 04,0.0,,,1,24.77,4.32
+SKU-0793,belt,Synthetic belt part 0793,,Supplier 04,0.0,,,27,14.95,7.52
+SKU-0794,sensor,Synthetic sensor part 0794,,Supplier 09,0.0,,,17,0.0,7.94
+SKU-0795,belt,Synthetic belt part 0795,,Supplier 06,0.0,,,82,20.11,2.32
+SKU-0796,belt,Synthetic belt part 0796,,Supplier 01,0.0,,,57,0.0,6.05
+SKU-0797,belt,Synthetic belt part 0797,,Supplier 11,0.0,,,16,19.55,4.46
+SKU-0798,idler tire,Synthetic idler tire part 0798,,Supplier 11,0.0,,,79,0.0,7.81
+SKU-0799,belt,Synthetic belt part 0799,,Supplier 10,0.0,,,91,0.0,5.82
+SKU-0800,idler tire,Synthetic idler tire part 0800,,Supplier 11,0.0,,,114,0.0,8.72
+SKU-0801,idler tire,Synthetic idler tire part 0801,,Supplier 04,0.0,,,6,0.0,4.1
+SKU-0802,belt,Synthetic belt part 0802,,Supplier 01,0.0,,,91,14.68,7.07
+SKU-0803,belt,Synthetic belt part 0803,,Supplier 03,0.0,,,49,0.0,5.18
+SKU-0804,idler tire,Synthetic idler tire part 0804,,Supplier 11,0.0,,,105,27.48,8.8
+SKU-0805,belt,Synthetic belt part 0805,,Supplier 06,0.0,,,19,7.87,2.72
