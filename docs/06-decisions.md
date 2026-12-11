@@ -22,11 +22,7 @@ The previous window is `[Last Data Date] - 30`. Both use `DATESINPERIOD` over `D
 
 **Consequences.** The dashboard stays populated after the extract stops; the last window ends on the newest order; a refresh or regenerated model moves the anchor automatically.
 
-**Rejected.** `TODAY()` — empty once stale. A fixed date — drops recent days, breaks on refresh. A dated slicer — a filter, not a clock.
-
-**Scope.** Orders, product cost, total profit, customers and refunds, each with a last and previous window.
-
-## ADR-003 — Profit is reported gross and after the processing fee
+## ADR-003 — Profit is reported both gross and after the processing fee
 
 **Context.** The processing fee is a real cost, but applying it silently makes the profit definition unauditable.
 
@@ -44,10 +40,8 @@ The previous window is `[Last Data Date] - 30`. Both use `DATESINPERIOD` over `D
 
 ## ADR-005 — Support tickets stay outside the sales calendar
 
-**Context.** Tickets cover 2016-2026, while orders start in December 2020 and the sales calendar runs to October 2026. Ticket records include customer names, message bodies, order history and assignee fields, and tags can hold more than one value. A shared calendar or a wide ticket table would either distort the support history or expose personal data.
+**Context.** Tickets cover 2016-2026, while orders start in December 2020. The `DateTable` spans 2016-2026 but is a sales calendar. Ticket records include customer names, message bodies, order history and assignee fields, and tickets have no reliable order key. A shared calendar would imply a sales-date relationship the ticket process does not have.
 
 **Decision.** Keep `Ticket` and `TicketTag` as a separate operational star. `Ticket` is the fact, `TicketTag` is a many-to-many bridge, and the only relationship is `Ticket[ID]` to `TicketTag[ID]`. Do not relate tickets to `DateTable`; the support page uses `ConversationStartDate` and `Start Month`. Exclude customer name, messages, order history, assignee and related listing.
 
-**Consequences.** Support history stays complete without extending the sales calendar. The report cannot attribute tickets to orders, products or staff, so it answers backlog, tag and resolution questions only. Status and tags are the usable fields; priority is Low on 99.8% of tickets. The support page is an operational view, not a sales-support conversion model.
-
-**Rejected.** A `DateTable` relationship — it would truncate 2016-2019 or extend the sales calendar without sales rows. Loading customer names or messages — unnecessary personal data. Flattening tags into one column — it would lose multi-tag assignments.
+**Consequences.** Support history remains independent of the sales calendar. The report cannot attribute tickets to orders, products or staff, so it answers backlog, tag and status questions only.

@@ -1,6 +1,6 @@
 # Validation
 
-For the purposes of technical validation (for business requirement tests, see [07-uat.md](http://07-uat.md) ):
+For the purposes of technical validation (for business requirement tests, see [05-uat.md](05-uat.md) ):
 
 
 | Check                  | Status | Evidence and next action                                                                                                                                      |
