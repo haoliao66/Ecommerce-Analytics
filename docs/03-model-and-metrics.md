@@ -2,7 +2,7 @@
 
 ## Data model
 
-The published report uses synthetic generated data with the same schema and process shape as the real client database. The sales model has two fact grains, an order header and an order line; support is a separate fact.
+The published report uses synthetic data with the same schema and process shape as the real client database. The sales model has two fact grains, an order header and an order line; support is a separate fact.
 
 ![Data model](../screenshots/Data%20Model.png)
 
@@ -38,15 +38,15 @@ All relationships are single-direction except the one-to-one refund link, which 
 
 ## Metric definitions
 
-The sales model has two grains. Price in the `Order` table, with one row per `OrderID`; units and mix in the `Orderline` fact table, with one row per `SKU` per `OrderID`. 
+The sales model has two grains. Money is in the `Order` table, with one row per `OrderID`; units and mix are in the `OrderLine` fact table, with one row per `SKU` per `OrderID`.
 
 
 | KPI               | Definition                                                  | Grain     | Formula                                                                                                                                    |
 | ----------------- | ----------------------------------------------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
 | Total Sales       | What the customer paid, including tax and shipping          | Order     | `SUM ( 'Order'[TotalCost] )`                                                                                                               |
 | Gross Revenue     | Product revenue before tax and shipping                     | Order     | `SUM ( 'Order'[ProductCost] )`                                                                                                             |
-| Gross Profit      | Gross revenue subtracted by kit-adjusted manufacturing cost | Order     | `[Gross Revenue] - SUMX ( OrderLine, OrderLine[Quantity] * RELATED ( 'Order'[OrderQuantity] ) * RELATED ( Products[ManufacturerPrice] ) )` |
-| Total Profit      | Gross profit subtracted by marketplace processing fee       | Order     | `[Gross Profit] * 0.968 - 0.5 * [Total Orders]`                                                                                            |
+| Gross Profit      | Gross revenue less kit-adjusted manufacturing cost | Order     | `[Gross Revenue] - SUMX ( OrderLine, OrderLine[Quantity] * RELATED ( 'Order'[OrderQuantity] ) * RELATED ( Products[ManufacturerPrice] ) )` |
+| Total Profit      | Gross profit less the marketplace processing fee       | Order     | `[Gross Profit] * 0.968 - 0.5 * [Total Orders]`                                                                                            |
 | Total Orders      | Distinct orders                                             | Order     | `COUNTROWS ( 'Order' )`                                                                                                                    |
 | Kits Sold         | Kits purchased                                              | Order     | `SUM ( 'Order'[OrderQuantity] )`                                                                                                           |
 | Units Sold        | Parts sold                                                  | OrderLine | `SUMX ( OrderLine, OrderLine[Quantity] * RELATED ( 'Order'[OrderQuantity] ) )`                                                             |

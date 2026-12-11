@@ -1,6 +1,6 @@
 # Requirements
 
-The report supports 2 main decisions: which brands, models and part types drive revenue and profit, and consumer trends in the last 30 days. Revenue, profit and brand performance are must-haves. The backlog requirements of support and inventory are nice-to-haves, currently blocked by missing source data and upstream fixes.
+The report supports two main decisions: which brands, models and part types drive revenue and profit, and consumer trends in the last 30 days. Revenue, profit and brand performance are must-haves. The support and inventory requirements are nice-to-haves, currently blocked by missing source data and upstream fixes.
 
 ## Functional requirements
 
@@ -33,7 +33,7 @@ The report supports 2 main decisions: which brands, models and part types drive 
 
 ## Out of scope
 
-Cross-marketplace comparison, inventory optimisation, real-time refresh, forecasting and source-system changes, etc..
+Cross-marketplace comparison, inventory optimisation, real-time refresh, forecasting and source-system changes.
 
 ## User stories
 
@@ -69,7 +69,7 @@ As the business owner, I want order volume, kit count and parts separated, so th
 
 ## US-05 — Refunds and unmatched refunds
 
-As the business owner, I want track refund statuses to orders, so that I can see refund exposure without overstating the match.
+As the business owner, I want to track refund statuses against orders, so that I can see refund exposure without overstating the match.
 
 - Full refunds and matched refunds are separate values.
 - Refunds without an order are disclosed.

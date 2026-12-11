@@ -17,7 +17,7 @@ Requirement-to-story-to-test traceability is in [`02-requirements.md`](02-requir
 | UAT-06 | FR-05  | Check refunds, matched refunds and Refund Rate.                                 | Full, matched and unmatched refunds are separate; Refund Rate uses matched full refunds.                 | Logic matches; unmatched refunds are disclosed.                       | Pass    |
 | UAT-07 | FR-06  | Open Inventory and check the stock total.                                       | The inventory total is visible; no order-date slicer.                                                    | Total is visible; no date slicer.                                     | Partial |
 | UAT-08 | NFR-02 | Check definitions, validation and visual references.                            | Definitions and validation exist; visual references resolve; no PII.                                     | Documents exist; references resolve; no PII.                          | Pass    |
-| UAT-09 | FR-07  | Open Support Operations and check the backlog and tag split.                    | The `New` backlog, monthly volume, and tag mix are visible                                               | Cards and tag chart match                                             | Partial |
+| UAT-09 | FR-07  | Open Support Operations and check the backlog and tag split.                    | The `New` backlog, monthly volume and tag mix are visible.                                               | Cards and tag chart match.                                             | Partial |
 | UAT-10 | NFR-01 | Inspect the model for personal fields.                                          | No name, email, address, phone, GST ID or ticket body.                                                   | No personal fields; customer key only.                                | Pass    |
 | UAT-11 | —      | Confirm freshness behaviour.                                                    | Fixed synthetic extract; date range documented; manual refresh.                                          | Documented; refresh manual.                                           | Pass    |
 | UAT-12 | —      | Navigate every page at 1280 × 720.                                              | All pages render; navigation works; no broken visuals.                                                   | All pages render and navigate.                                        | Pass    |
@@ -27,5 +27,5 @@ Requirement-to-story-to-test traceability is in [`02-requirements.md`](02-requir
 
 | Role           | Decision                    | Date      |
 | -------------- | --------------------------- | --------- |
-| Business owner | Accepted                    | 2026-9-10 |
-| Analyst        | Tests executed and recorded | 2026-9-01 |
+| Business owner | Accepted                    | 2026-09-10 |
+| Analyst        | Tests executed and recorded | 2026-09-01 |

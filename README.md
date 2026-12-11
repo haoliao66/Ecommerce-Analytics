@@ -1,6 +1,6 @@
 # Ecommerce Analytics
 
-A portfolio case study for order-to-support analytics, based on a real ecommerce business. Organization details are redacted under NDA; the published dataset, report and screenshots are synthetically generated based on real data structure. It covers revenue and profit, brand and product performance, inventory visibility, support backlog and the data gaps that limit those answers. No real customer or business rows are published.
+A portfolio case study for order-to-support analytics, based on a real ecommerce business. Organization details are redacted under NDA; the published dataset and report use synthetic data with the same structure as the real data, and the screenshots show that synthetic report. It covers revenue and profit, brand and product performance, inventory visibility, support backlog and the data gaps that limit those answers. No real customer or business rows are published.
 
 ## Report pages
 
@@ -8,7 +8,7 @@ A portfolio case study for order-to-support analytics, based on a real ecommerce
 | Page               | Purpose                                             |
 | ------------------ | --------------------------------------------------- |
 | Monthly Dashboard  | Rolling 30-day cards and monthly direction          |
-| Sales Overview     | Income trends over time, brand mix and order volume |
+| Sales Overview     | Revenue trends over time, brand mix and order volume |
 | Brands and Types   | Brand, model and product-type comparison            |
 | Inventory          | Current stock by product and type                   |
 | Support Operations | Backlog, status, tag mix and resolution time        |
@@ -36,7 +36,7 @@ A portfolio case study for order-to-support analytics, based on a real ecommerce
 
 ![Support Operations](screenshots/Support%20Operations.png)
 
-## Technical Documentation:
+## Technical documentation
 
 The numbered documents show the analysis and delivery work behind the report: discovery, requirements, metric definitions, model design, validation, user stories, UAT, decisions and limitations.
 
@@ -63,7 +63,7 @@ The model uses Order and OrderLine facts, product, customer and date dimensions,
 
 ## Validation
 
-Technical validation covers keys, relationships, date filtering, measure grains and formulas; while UAT covers requirement acceptance. Exact synthetic values are not business results. For checks and statuses, see [04-validation.md](docs/04-validation.md); for acceptance, see [05-uat.md](docs/05-uat.md).
+Technical validation covers keys, relationships, date filtering, measure grains and formulas. UAT covers requirement acceptance. Exact synthetic values are not business results. For checks and statuses, see [04-validation.md](docs/04-validation.md); for acceptance, see [05-uat.md](docs/05-uat.md).
 
 ## Reproduce
 
@@ -79,4 +79,4 @@ The generator uses a fixed seed and writes `data/synthetic/`. It does not read r
 
 ## How this was built
 
-Following IIBA’s recommendations ([Enrich Business Analysis Experience for Your Stakeholders Using AI Tools](https://www.iiba.org/business-analysis-blogs/enrich-business-analysis-experience-for-your-stakeholders-using-ai-tools/), IIBA Analyst Catalyst Blog), I used AI to produce a strong first draft from my own session notes, which I then manually reviewed, corrected and validated for final draft. The documentations are reconstructed after the working model is delivered.
+Following IIBA’s recommendations ([Enrich Business Analysis Experience for Your Stakeholders Using AI Tools](https://www.iiba.org/business-analysis-blogs/enrich-business-analysis-experience-for-your-stakeholders-using-ai-tools/), IIBA Analyst Catalyst Blog), I used AI to produce a strong first draft from my own session notes, then manually reviewed, corrected and validated it against the model. The documentation was reconstructed after the working model was delivered.
